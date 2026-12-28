@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>بوابة الصيدليات والموزعين | متجر التسامح - حلب</title>
+  <meta name="theme-color" content="#0B3B2D" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230B3B2D'/%3E%3Crect x='4' y='4' width='56' height='56' rx='13' fill='none' stroke='%23C8A03F' stroke-width='2.5'/%3E%3Cpath d='M32 14L17 20v12c0 10.5 6.4 20 15 22.8C40.6 52 47 42.5 47 32V20L32 14z' fill='none' stroke='%23F3D98B' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M25.5 32.5l4.2 4.2 8.8-10.2' fill='none' stroke='%23F3D98B' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F9F6F0;
+      --surface: #FFFFFF;
+      --emerald: #0B3B2D;
+      --emerald-dark: #06241B;
+      --emerald-light: #145A45;
+      --gold: #C8A03F;
+      --gold-light: #F3D98B;
+      --gold-soft: #FBF5E6;
+      --text: #1E2421;
+      --muted: #5C6761;
+      --border: #E6DFD1;
+      --wa: #25D366;
+      --wa-dark: #1BA950;
+      --danger: #C62828;
+      --shadow: 0 10px 30px rgba(11, 59, 45, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Cairo', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+    a { text-decoration: none; color: inherit; }
+    button, input, select { font-family: inherit; }
+
+    .container {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    header {
+      background: var(--emerald-dark);
+      color: #fff;
+      border-bottom: 2px solid rgba(200, 160, 63, 0.35);
+      padding: 14px 0;
+    }
+
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand-title {
+      font-size: 1.45rem;
+      font-weight: 900;
+      background: linear-gradient(135deg, #FFF1C2, #C8A03F);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      display: block;
+      line-height: 1.2;
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      color: rgba(255, 255, 255, 0.78);
+      font-weight: 700;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 11px 18px;
+      border-radius: 12px;
+      font-weight: 800;
+      font-size: 0.93rem;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.15s, background 0.2s;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn:disabled { opacity: 0.65; cursor: not-allowed; }
+    .btn-emerald { background: var(--emerald); color: #fff; }
+    .btn-emerald:hover { background: var(--emerald-light); }
+    .btn-gold { background: linear-gradient(135deg, #E6BE5E, #C8A03F); color: var(--emerald-dark); }
+    .btn-wa { background: var(--wa); color: #fff; box-shadow: 0 6px 18px rgba(37, 211, 102, 0.28); }
+    .btn-wa:hover { background: var(--wa-dark); }
+    .btn-outline { background: transparent; color: #fff; border: 1.5px solid rgba(255,255,255,0.35); }
+    .btn-outline-dark { background: #fff; color: var(--emerald); border: 1.5px solid var(--emerald); }
+    .btn-sm { padding: 7px 13px; font-size: 0.83rem; border-radius: 10px; }
+
+    /* Gate Card */
+    .gate-wrap {
+      max-width: 470px;
+      margin: 46px auto 60px;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 24px;
+      padding: 28px 24px;
+      box-shadow: var(--shadow);
+      text-align: center;
+    }
+
+    .gate-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 18px;
+      margin: 0 auto 14px;
+      background: linear-gradient(135deg, var(--emerald-dark), var(--emerald));
+      border: 2px solid var(--gold);
+      display: grid;
+      place-items: center;
+      font-size: 1.8rem;
+    }
+
+    .gate-wrap h1 {
+      color: var(--emerald);
+      font-size: 1.45rem;
+      font-weight: 900;
+      margin-bottom: 8px;
+    }
+
+    .gate-wrap p {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 20px;
+    }
+
+    .code-input-wrap {
+      position: relative;
+      margin-bottom: 12px;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      background: #FCFBF8;
+      font-size: 1rem;
+      color: var(--text);
+      outline: none;
+    }
+    .form-control:focus { border-color: var(--emerald); background: #fff; }
+
+    .eye-btn {
+      position: absolute;
+      left: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      font-size: 1.1rem;
+      color: var(--muted);
+      padding: 4px;
+    }
+
+    .err-msg {
+      color: var(--danger);
+      background: #FDECEC;
+      border: 1px solid #F7C6C6;
+      border-radius: 11px;
+      padding: 9px 12px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      display: none;
+    }
+
+    .divider {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 20px 0 16px;
+      color: var(--muted);
+      font-size: 0.83rem;
+      font-weight: 700;
+    }
+    .divider::before, .divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+
+    /* Portal View */
+    .portal-view { display: none; padding: 28px 0 56px; }
+
+    .portal-banner {
+      background: linear-gradient(135deg, var(--emerald-dark), var(--emerald));
+      color: #fff;
+      border-radius: 22px;
+      padding: 24px;
+      margin-bottom: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      border: 1.5px solid rgba(200, 160, 63, 0.4);
+    }
+
+    .portal-banner h2 {
+      color: var(--gold-light);
+      font-size: 1.4rem;
+      font-weight: 900;
+      margin-bottom: 4px;
+    }
+
+    .portal-banner p {
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.86);
+    }
+
+    .section-title {
+      color: var(--emerald);
+      font-size: 1.3rem;
+      font-weight: 900;
+      margin-bottom: 6px;
+    }
+
+    .section-sub {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 18px;
+    }
+
+    .tiers-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+
+    .tier-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .tier-card:hover { transform: translateY(-3px); border-color: var(--gold); }
+    .tier-card.best {
+      border: 2px solid var(--gold);
+      background: linear-gradient(180deg, #FFFDF7 0%, #FFFFFF 100%);
+    }
+
+    .tier-badge {
+      align-self: flex-start;
+      background: var(--gold-soft);
+      color: #8A691B;
+      border: 1px solid rgba(200,160,63,0.4);
+      font-size: 0.76rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .tier-card.best .tier-badge {
+      background: linear-gradient(135deg, #E6BE5E, #C8A03F);
+      color: var(--emerald-dark);
+    }
+
+    .tier-card h3 {
+      color: var(--emerald);
+      font-size: 1.12rem;
+      font-weight: 900;
+      margin-bottom: 6px;
+    }
+
+    .tier-meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+
+    .tier-price-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px;
+      margin-bottom: 14px;
+    }
+
+    .tier-price {
+      font-size: 1.4rem;
+      font-weight: 900;
+      color: var(--emerald);
+      line-height: 1.2;
+    }
+
+    .tier-unit {
+      font-size: 0.82rem;
+      color: var(--muted);
+      font-weight: 700;
+      margin-top: 3px;
+    }
+
+    .profit-pill {
+      display: inline-block;
+      margin-top: 8px;
+      background: #E8F5EE;
+      color: #126A3E;
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    /* Calculator */
+    .calc-card {
+      background: var(--surface);
+      border: 1.5px solid rgba(200, 160, 63, 0.45);
+      border-radius: 22px;
+      padding: 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 28px;
+    }
+
+    .calc-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    .form-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+    .form-group label { font-size: 0.86rem; font-weight: 800; color: var(--emerald); }
+
+    .price-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 8px;
+    }
+
+    .chip-btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border);
+      background: #fff;
+      color: var(--emerald);
+      font-weight: 800;
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+    .chip-btn.active {
+      background: var(--emerald);
+      color: var(--gold-light);
+      border-color: var(--emerald);
+    }
+
+    .calc-results {
+      background: linear-gradient(145deg, var(--emerald-dark), var(--emerald));
+      color: #fff;
+      border-radius: 18px;
+      padding: 20px;
+    }
+
+    .res-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 0;
+      border-bottom: 1px dashed rgba(255,255,255,0.16);
+      font-size: 0.9rem;
+    }
+    .res-row:last-child { border-bottom: none; }
+    .res-big {
+      margin-top: 10px;
+      padding-top: 12px;
+      border-top: 1.5px solid rgba(243, 217, 139, 0.4);
+      font-size: 1.12rem;
+      color: var(--gold-light);
+    }
+
+    .perks-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .perk-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      font-size: 0.88rem;
+    }
+    .perk-card strong { color: var(--emerald); display: block; margin-bottom: 4px; font-size: 0.96rem; }
+    .perk-card span { color: var(--muted); }
+
+    /* Order Modal */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(6, 36, 27, 0.72);
+      backdrop-filter: blur(4px);
+      z-index: 200;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+    }
+    .modal-overlay.open { display: flex; }
+    .modal-box {
+      background: #fff;
+      width: 100%;
+      max-width: 520px;
+      max-height: 92vh;
+      overflow-y: auto;
+      border-radius: 22px;
+      padding: 22px;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.35);
+    }
+    .modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .modal-header h3 { color: var(--emerald); font-size: 1.15rem; font-weight: 900; }
+    .close-x {
+      width: 34px; height: 34px; border-radius: 9px;
+      border: 1px solid var(--border); background: var(--bg);
+      font-size: 1.2rem; font-weight: 800; cursor: pointer;
+    }
+    .msg-preview {
+      background: #F0F7F2;
+      border: 1px dashed #9AC9AF;
+      border-radius: 12px;
+      padding: 12px;
+      font-size: 0.85rem;
+      white-space: pre-line;
+      color: #173626;
+      margin: 12px 0 14px;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 300;
+      background: var(--emerald-dark);
+      color: #fff;
+      border: 1px solid var(--gold);
+      padding: 11px 16px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      display: none;
+    }
+    .toast.show { display: block; }
+
+    @media (max-width: 800px) {
+      .calc-grid, .perks-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav-bar">
+      <div>
+        <span class="brand-title">التسامح • بوابة الجملة</span>
+        <span class="brand-sub">مخصصة للصيدليات ونقاط البيع المعتمدة في حلب</span>
+      </div>
+      <a href="index.html" class="btn btn-outline btn-sm">← العودة لمتجر الأفراد</a>
+    </div>
+  </header>
+
+  <!-- Gate View (Zero hardcoded codes or prices) -->
+  <div class="container" id="gateView">
+    <div class="gate-wrap">
+      <div class="gate-icon">🏥</div>
+      <h1>بوابة الصيدليات والموزعين</h1>
+      <p>أدخل كود الدعوة المخصّص لك للاطلاع على لائحة أسعار الجملة، باقات البونص، وحاسبة أرباح الصيدلية.</p>
+
+      <div class="code-input-wrap">
+        <input
+          type="password"
+          id="gateCodeInput"
+          class="form-control"
+          dir="ltr"
+          autocomplete="off"
+          placeholder="أدخل كود الدعوة هنا"
+          style="text-align:center; font-weight:800; letter-spacing:1px; padding-left:44px;"
+          onkeydown="if(event.key==='Enter') unlockGate()"
+        />
+        <button type="button" class="eye-btn" id="toggleEyeBtn" onclick="toggleCodeVisibility()" aria-label="إظهار أو إخفاء الكود">👁️</button>
+      </div>
+
+      <div id="gateErr" class="err-msg"></div>
+
+      <button type="button" id="unlockBtn" class="btn btn-emerald" style="width:100%;" onclick="unlockGate()">
+        🔓 فتح عروض الجملة وحاسبة الأرباح
+      </button>
+
+      <div class="divider">لا تملك كود دعوة؟</div>
+
+      <a id="requestCodeWaBtn" class="btn btn-wa" style="width:100%;" href="https://wa.me/963962096724?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%88%D8%B1%D8%AD%D9%85%D8%A9%20%D8%A7%D9%84%D9%84%D9%87%D8%8C%20%D8%A3%D9%86%D8%A7%20%D8%B5%D8%A7%D8%AD%D8%A8%20%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9%20%2F%20%D9%85%D8%AD%D9%84%20%D9%81%D9%8A%20%D8%AD%D9%84%D8%A8%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D8%AD%D8%B5%D9%88%D9%84%20%D8%B9%D9%84%D9%89%20%D9%83%D9%88%D8%AF%20%D8%A7%D9%84%D8%AF%D8%AE%D9%88%D9%84%20%D9%84%D8%A8%D9%88%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AC%D9%85%D9%84%D8%A9%20%D9%84%D8%B3%D9%88%D8%A7%D9%83%20%D8%A7%D9%84%D8%AA%D8%B3%D8%A7%D9%85%D8%AD." target="_blank" rel="noopener noreferrer">
+        اطلب كود الدعوة عبر واتساب
+      </a>
+    </div>
+  </div>
+
+  <!-- Unlocked Wholesale Portal -->
+  <div class="container portal-view" id="portalView">
+    <div class="portal-banner">
+      <div>
+        <h2>أهلاً بكم في بوابة الجملة لمتجر التسامح</h2>
+        <p>الأسعار بالليرة السورية القديمة • التوصيل مجاني لباب الصيدلية في حلب • الدفع عند الاستلام</p>
+      </div>
+      <button type="button" class="btn btn-outline btn-sm" onclick="lockGate()">🔒 قفل البوابة</button>
+    </div>
+
+    <h3 class="section-title">📦 باقات الجملة وعروض البونص</h3>
+    <p class="section-sub">عود أراك سعودي طري بتغليف مفرّغ من الهواء داخل حافظة قلمية بمشبك للجيب — تشكيلة الحرمين والريحان والروحان والفضل.</p>
+
+    <div class="tiers-grid" id="tiersGrid"></div>
+
+    <!-- Pharmacy Profit Calculator -->
+    <div class="calc-card">
+      <h3 class="section-title">🧮 حاسبة أرباح الصيدلية</h3>
+      <p class="section-sub">اختر الباقة وسعر المبيع للزبون في صيدليتك لتعرف صافي ربحك مباشرة:</p>
+
+      <div class="calc-grid">
+        <div>
+          <div class="form-group">
+            <label>الباقة المختارة</label>
+            <select id="calcTierSelect" class="form-control" onchange="updateCalculator()"></select>
+          </div>
+          <div class="form-group">
+            <label>سعر المبيع المقترح للقطعة في الصيدلية (ل.س قديمة)</label>
+            <div class="price-chips" id="retailChips">
+              <button type="button" class="chip-btn" onclick="setRetailPrice(12500)">12,500 ل.س</button>
+              <button type="button" class="chip-btn" onclick="setRetailPrice(14000)">14,000 ل.س</button>
+              <button type="button" class="chip-btn active" onclick="setRetailPrice(15000)">15,000 ل.س</button>
+            </div>
+            <input type="number" id="calcRetailInput" class="form-control" value="15000" min="1000" step="500" oninput="syncChipsAndCalc()" />
+          </div>
+          <button type="button" class="btn btn-wa" style="width:100%;" onclick="openOrderFromCalc()">
+            اطلب هذه الباقة لصيدليتك عبر واتساب
+          </button>
+        </div>
+
+        <div class="calc-results" id="calcResultsBox"></div>
+      </div>
+    </div>
+
+    <div class="perks-grid">
+      <div class="perk-card">
+        <strong>🚚 توصيل مجاني لباب الصيدلية</strong>
+        <span>نوصّل طلبات الجملة مجاناً إلى كافة أحياء مدينة حلب مع الدفع نقداً عند الاستلام.</span>
+      </div>
+      <div class="perk-card">
+        <strong>📍 دعاية مجانية لصيدليتكم</strong>
+        <span>نُدرج اسم صيدليتكم وموقعها على خرائط غوغل ضمن قسم «الصيدليات المعتمدة» في متجرنا لتوجيه زبائن الحي للشراء منكم.</span>
+      </div>
+      <div class="perk-card">
+        <strong>🛡️ صلاحية ونضارة طويلة</strong>
+        <span>التغليف الحراري المفرّغ من الهواء يحفظ طراوة العود لأشهر طويلة دون جفاف على الرف.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Wholesale Order Modal -->
+  <div class="modal-overlay" id="orderModal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3>طلب توريد جملة عبر واتساب</h3>
+        <button type="button" class="close-x" onclick="closeOrderModal()">×</button>
+      </div>
+      <div class="form-group">
+        <label>باقة الجملة</label>
+        <select id="ordTierSelect" class="form-control" onchange="updateOrderMsg()"></select>
+      </div>
+      <div class="form-group">
+        <label>الكمية (عدد العروض / الباقات)</label>
+        <input type="number" id="ordQtyInput" class="form-control" min="1" value="1" oninput="updateOrderMsg()" />
+      </div>
+      <div class="form-group">
+        <label>اسم الصيدلية أو المحل</label>
+        <input type="text" id="ordPharmaName" class="form-control" placeholder="مثلاً: صيدلية الشفاء" oninput="updateOrderMsg()" />
+      </div>
+      <div class="form-group">
+        <label>الحي والعنوان في حلب</label>
+        <input type="text" id="ordAddress" class="form-control" placeholder="مثلاً: الفرقان - شارع الأكسبريس" oninput="updateOrderMsg()" />
+      </div>
+      <div class="form-group">
+        <label>ملاحظات إضافية (اختياري)</label>
+        <input type="text" id="ordNotes" class="form-control" placeholder="الوقت المناسب للتسليم أو رغبة بالإدراج بالموقع..." oninput="updateOrderMsg()" />
+      </div>
+      <div class="msg-preview" id="ordMsgPreview"></div>
+      <div style="display:flex; flex-direction:column; gap:8px;">
+        <a id="ordWaLink" class="btn btn-wa" href="#" target="_blank" rel="noopener noreferrer" style="width:100%;">إرسال طلب التوريد عبر واتساب</a>
+        <button type="button" class="btn btn-outline-dark btn-sm" onclick="copyOrderMsg()">📋 نسخ نص الطلب</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toastBox"></div>
+
+  <script>
+    let currentWaNumber = '963962096724';
+    let wholesaleTiers = [];
+
+    function fmtNum(n) {
+      return Number(n || 0).toLocaleString('en-US');
+    }
+
+    function escapeHtml(s) {
+      return String(s || '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    }
+
+    function buildWaUrl(text) {
+      const num = (currentWaNumber || '963962096724').replace(/[^0-9]/g, '');
+      return `https://wa.me/${num}?text=${encodeURIComponent(text)}`;
+    }
+
+    function showToast(msg) {
+      const b = document.getElementById('toastBox');
+      b.textContent = msg;
+      b.classList.add('show');
+      clearTimeout(b._t);
+      b._t = setTimeout(() => b.classList.remove('show'), 3000);
+    }
+
+    function toggleCodeVisibility() {
+      const inp = document.getElementById('gateCodeInput');
+      inp.type = inp.type === 'password' ? 'text' : 'password';
+    }
+
+    window.onPublicWaLoaded = function(wa) {
+      if (!wa) return;
+      currentWaNumber = wa;
+      const reqMsg = 'السلام عليكم ورحمة الله، أنا صاحب صيدلية / محل في حلب وأرغب بالحصول على كود الدخول لبوابة أسعار الجملة لسواك التسامح.';
+      document.getElementById('requestCodeWaBtn').href = buildWaUrl(reqMsg);
+    };
+
+    async function unlockGate(forcedCode) {
+      const inp = document.getElementById('gateCodeInput');
+      const code = (forcedCode !== undefined ? forcedCode : inp.value).trim();
+      const errEl = document.getElementById('gateErr');
+      const btn = document.getElementById('unlockBtn');
+      errEl.style.display = 'none';
+
+      if (!code) {
+        errEl.textContent = 'يرجى إدخال كود الدعوة أولاً.';
+        errEl.style.display = 'block';
+        return;
+      }
+
+      if (code.includes('/') || code === '.' || code === '..') {
+        errEl.textContent = 'كود الدعوة غير صحيح.';
+        errEl.style.display = 'block';
+        return;
+      }
+
+      btn.disabled = true;
+      btn.textContent = 'جاري التحقق من الكود...';
+
+      try {
+        const data = await window.fetchWholesaleGate(code);
+        if (!data || !Array.isArray(data.tiers) || !data.tiers.length) {
+          errEl.textContent = 'كود الدعوة غير صحيح أو لم يتم تفعيله بعد. تأكد من الأحرف أو اطلبه عبر واتساب.';
+          errEl.style.display = 'block';
+          return;
+        }
+
+        if (data.waNumber) currentWaNumber = data.waNumber;
+        wholesaleTiers = data.tiers;
+        document.getElementById('gateView').style.display = 'none';
+        document.getElementById('portalView').style.display = 'block';
+        renderPortal();
+
+        // Clean URL query param after unlock
+        if (window.location.search) {
+          window.history.replaceState({}, document.title, window.location.pathname);
+        }
+      } catch (e) {
+        errEl.textContent = 'تعذّر الاتصال بالسيرفر حالياً، تحقق من اتصال الإنترنت وحاول مجدداً.';
+        errEl.style.display = 'block';
+      } finally {
+        btn.disabled = false;
+        btn.textContent = '🔓 فتح عروض الجملة وحاسبة الأرباح';
+      }
+    }
+
+    function lockGate() {
+      wholesaleTiers = [];
+      document.getElementById('gateCodeInput').value = '';
+      document.getElementById('portalView').style.display = 'none';
+      document.getElementById('gateView').style.display = 'block';
+    }
+
+    function renderPortal() {
+      const retailRef = parseFloat(document.getElementById('calcRetailInput').value) || 15000;
+      const grid = document.getElementById('tiersGrid');
+
+      grid.innerHTML = wholesaleTiers.map((t, idx) => {
+        const paid = Number(t.paid) || 1;
+        const free = Number(t.free) || 0;
+        const total = Number(t.total) || 0;
+        const totalUnits = paid + free;
+        const effUnit = Math.round(total / totalUnits);
+        const estProfit = (retailRef * totalUnits) - total;
+        const isBest = idx === 1 || (wholesaleTiers.length === 1 && idx === 0);
+
+        return `
+          <div class="tier-card ${isBest ? 'best' : ''}">
+            <span class="tier-badge">${free > 0 ? `🎁 +${free} قطعة مجاناً` : 'بداية مثالية للصيدليات'}</span>
+            <h3>${escapeHtml(t.label)}</h3>
+            <div class="tier-meta">إجمالي الكمية المستلمة: <strong>${fmtNum(totalUnits)} قطعة</strong></div>
+            <div class="tier-price-box">
+              <div class="tier-price">${fmtNum(total)} <span style="font-size:0.86rem;">ل.س</span></div>
+              <div class="tier-unit">التكلفة الفعلية: ${fmtNum(effUnit)} ل.س / قطعة</div>
+              ${estProfit > 0 ? `<span class="profit-pill">ربح متوقع: ${fmtNum(estProfit)} ل.س</span>` : ''}
+            </div>
+            <div style="display:flex; flex-direction:column; gap:7px; margin-top:auto;">
+              <button type="button" class="btn btn-wa btn-sm" onclick="openOrderModal(${idx})">اطلب عبر واتساب</button>
+              <button type="button" class="btn btn-outline-dark btn-sm" onclick="selectTierInCalc(${idx})">احسب ربحك عليها</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      const opts = wholesaleTiers.map((t, i) => {
+        const totalUnits = (Number(t.paid) || 0) + (Number(t.free) || 0);
+        return `<option value="${i}">${escapeHtml(t.label)} (${fmtNum(totalUnits)} قطعة) — ${fmtNum(t.total)} ل.س</option>`;
+      }).join('');
+
+      const calcSel = document.getElementById('calcTierSelect');
+      const prevIdx = calcSel.value;
+      calcSel.innerHTML = opts;
+      if (prevIdx !== '' && wholesaleTiers[prevIdx]) calcSel.value = prevIdx;
+
+      document.getElementById('ordTierSelect').innerHTML = opts;
+      updateCalculator();
+    }
+
+    function setRetailPrice(val) {
+      document.getElementById('calcRetailInput').value = val;
+      syncChipsAndCalc();
+    }
+
+    function syncChipsAndCalc() {
+      const val = parseFloat(document.getElementById('calcRetailInput').value) || 0;
+      document.querySelectorAll('#retailChips .chip-btn').forEach(b => {
+        const num = parseInt(b.textContent.replace(/[^0-9]/g, ''));
+        b.classList.toggle('active', num === val);
+      });
+      renderPortal();
+    }
+
+    function selectTierInCalc(idx) {
+      document.getElementById('calcTierSelect').value = idx;
+      updateCalculator();
+      document.querySelector('.calc-card').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    function updateCalculator() {
+      const idx = parseInt(document.getElementById('calcTierSelect').value) || 0;
+      const t = wholesaleTiers[idx];
+      if (!t) return;
+      const paid = Number(t.paid) || 1;
+      const free = Number(t.free) || 0;
+      const totalCost = Number(t.total) || 0;
+      const totalUnits = paid + free;
+      const effCost = totalCost / totalUnits;
+      const retail = parseFloat(document.getElementById('calcRetailInput').value) || 0;
+      const totalRevenue = retail * totalUnits;
+      const netProfit = totalRevenue - totalCost;
+      const profitPerUnit = retail - effCost;
+      const roi = totalCost > 0 ? Math.round((netProfit / totalCost) * 100) : 0;
+
+      document.getElementById('calcResultsBox').innerHTML = `
+        <div class="res-row"><span>إجمالي القطع المستلمة:</span><strong>${fmtNum(totalUnits)} قطعة (${paid}${free > 0 ? ' + ' + free + ' مجاناً' : ''})</strong></div>
+        <div class="res-row"><span>تكلفة الشراء الكلية:</span><strong>${fmtNum(totalCost)} ل.س</strong></div>
+        <div class="res-row"><span>التكلفة الفعلية للقطعة:</span><strong>${fmtNum(Math.round(effCost))} ل.س</strong></div>
+        <div class="res-row"><span>إجمالي المبيعات بالصيدلية:</span><strong>${fmtNum(Math.round(totalRevenue))} ل.س</strong></div>
+        <div class="res-row"><span>صافي الربح في القطعة الواحدة:</span><strong>${fmtNum(Math.round(profitPerUnit))} ل.س</strong></div>
+        <div class="res-row res-big"><span>✨ صافي ربح الصيدلية الكلي:</span><strong>${fmtNum(Math.round(netProfit))} ل.س (${roi}%)</strong></div>
+      `;
+    }
+
+    function openOrderFromCalc() {
+      const idx = parseInt(document.getElementById('calcTierSelect').value) || 0;
+      openOrderModal(idx);
+    }
+
+    function openOrderModal(idx) {
+      document.getElementById('ordTierSelect').value = idx;
+      document.getElementById('ordQtyInput').value = 1;
+      updateOrderMsg();
+      document.getElementById('orderModal').classList.add('open');
+    }
+
+    function closeOrderModal() {
+      document.getElementById('orderModal').classList.remove('open');
+    }
+
+    function getWholesaleOrderText() {
+      const idx = parseInt(document.getElementById('ordTierSelect').value) || 0;
+      const t = wholesaleTiers[idx];
+      if (!t) return '';
+      const qty = Math.max(1, parseInt(document.getElementById('ordQtyInput').value) || 1);
+      const totalUnits = ((Number(t.paid) || 0) + (Number(t.free) || 0)) * qty;
+      const totalPrice = (Number(t.total) || 0) * qty;
+      const pharma = document.getElementById('ordPharmaName').value.trim() || 'غير محدد';
+      const addr = document.getElementById('ordAddress').value.trim() || 'حلب';
+      const notes = document.getElementById('ordNotes').value.trim();
+
+      let msg = `السلام عليكم ورحمة الله، طلب توريد جملة من بوابة الصيدليات (متجر التسامح):\n\n`;
+      msg += `📦 الباقة: *${t.label}* × ${qty}\n`;
+      msg += `🔢 إجمالي القطع: *${fmtNum(totalUnits)} قطعة*\n`;
+      msg += `💵 الإجمالي: *${fmtNum(totalPrice)} ل.س قديمة*\n`;
+      msg += `🏥 اسم الصيدلية / المحل: ${pharma}\n`;
+      msg += `📍 العنوان في حلب: ${addr}`;
+      if (notes) msg += `\n📝 ملاحظات: ${notes}`;
+      return msg;
+    }
+
+    function updateOrderMsg() {
+      const msg = getWholesaleOrderText();
+      document.getElementById('ordMsgPreview').textContent = msg;
+      document.getElementById('ordWaLink').href = buildWaUrl(msg);
+    }
+
+    function copyOrderMsg() {
+      const msg = getWholesaleOrderText();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(msg).then(() => showToast('تم نسخ نص الطلب!'));
+      }
+    }
+  </script>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-app.js";
+    import { getFirestore, doc, getDoc } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-firestore.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyAP9qxWJVVuhzDHCRCJT1SxJo5ZOxnd4AM",
+      authDomain: "altasamoh-c0315.firebaseapp.com",
+      projectId: "altasamoh-c0315",
+      storageBucket: "altasamoh-c0315.firebasestorage.app",
+      messagingSenderId: "162744059006",
+      appId: "1:162744059006:web:63f356ce28f9649cbfc42f"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+
+    // Fetch public WhatsApp number
+    getDoc(doc(db, "stores", "public")).then(snap => {
+      if (snap.exists() && snap.data().waNumber) {
+        window.onPublicWaLoaded(snap.data().waNumber);
+      }
+    }).catch(() => {});
+
+    // Server-verified invite code lookup
+    window.fetchWholesaleGate = async function(code) {
+      const snap = await getDoc(doc(db, "wholesale_gates", code));
+      return snap.exists() ? snap.data() : null;
+    };
+
+    // Auto-unlock if shared via direct link (?code=...)
+    const params = new URLSearchParams(window.location.search);
+    const urlCode = params.get('code');
+    if (urlCode) {
+      document.getElementById('gateCodeInput').value = urlCode;
+      window.unlockGate(urlCode);
+    }
+  </script>
+</body>
+</html>
