@@ -47,17 +47,9 @@
       gap: 10px;
     }
 
-    .topbar h1 {
-      font-size: 1.2rem;
-      font-weight: 900;
-      color: var(--gold-light);
-    }
+    .topbar h1 { font-size: 1.2rem; font-weight: 900; color: var(--gold-light); }
 
-    .wrap {
-      max-width: 980px;
-      margin: 22px auto;
-      padding: 0 14px 40px;
-    }
+    .wrap { max-width: 980px; margin: 22px auto; padding: 0 14px 40px; }
 
     .card {
       background: var(--surface);
@@ -68,10 +60,7 @@
       margin-bottom: 16px;
     }
 
-    .login-card {
-      max-width: 420px;
-      margin: 48px auto;
-    }
+    .login-card { max-width: 420px; margin: 48px auto; }
 
     .btn {
       display: inline-flex;
@@ -95,84 +84,45 @@
     .btn-sm { padding: 6px 11px; font-size: 0.82rem; border-radius: 9px; }
 
     .sync-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      padding: 3px 10px;
-      border-radius: 999px;
-      font-size: 0.75rem;
-      font-weight: 800;
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 3px 10px; border-radius: 999px; font-size: 0.75rem; font-weight: 800;
     }
     .sync-ok { background: #E8F5EE; color: #126A3E; }
     .sync-busy { background: #FFF8E1; color: #9C6A00; }
     .sync-off { background: #FDECEC; color: #B71C1C; }
 
     .role-badge {
-      display: inline-block;
-      padding: 2px 9px;
-      border-radius: 999px;
-      font-size: 0.74rem;
-      font-weight: 800;
-      margin-right: 6px;
+      display: inline-block; padding: 2px 9px; border-radius: 999px;
+      font-size: 0.74rem; font-weight: 800; margin-right: 6px;
     }
     .role-admin { background: #FBF5E6; color: #8A691B; border: 1px solid #C8A03F; }
     .role-partner { background: rgba(255,255,255,0.14); color: #fff; }
 
     .setup-alert {
-      background: #FFF8E1;
-      border: 1.5px solid #E6BE5E;
-      color: #6B4F10;
-      border-radius: 13px;
-      padding: 12px 15px;
-      margin-bottom: 14px;
-      font-size: 0.86rem;
-      font-weight: 700;
-      display: none;
+      background: #FFF8E1; border: 1.5px solid #E6BE5E; color: #6B4F10;
+      border-radius: 13px; padding: 12px 15px; margin-bottom: 14px;
+      font-size: 0.86rem; font-weight: 700; display: none;
     }
 
-    .kpi-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 10px;
-      margin-bottom: 16px;
-    }
+    .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 16px; }
     .kpi-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 13px;
-      text-align: center;
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 13px; text-align: center;
     }
     .kpi-card.highlight {
       background: linear-gradient(135deg, var(--emerald-dark), var(--emerald));
-      color: #fff;
-      border-color: var(--gold);
+      color: #fff; border-color: var(--gold);
     }
     .kpi-label { font-size: 0.76rem; font-weight: 700; opacity: 0.82; margin-bottom: 4px; }
     .kpi-val { font-size: 1.08rem; font-weight: 900; }
     .kpi-card.highlight .kpi-val { color: var(--gold-light); }
 
-    .tabs-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 8px;
-      margin-bottom: 16px;
-    }
+    .tabs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 16px; }
     .tab-btn {
-      padding: 10px 8px;
-      border-radius: 12px;
-      border: 1.5px solid var(--border);
-      background: #fff;
-      color: var(--text);
-      font-weight: 800;
-      font-size: 0.85rem;
-      cursor: pointer;
+      padding: 10px 8px; border-radius: 12px; border: 1.5px solid var(--border);
+      background: #fff; color: var(--text); font-weight: 800; font-size: 0.85rem; cursor: pointer;
     }
-    .tab-btn.active {
-      background: var(--emerald);
-      color: var(--gold-light);
-      border-color: var(--emerald);
-    }
+    .tab-btn.active { background: var(--emerald); color: var(--gold-light); border-color: var(--emerald); }
     .tab-panel { display: none; }
     .tab-panel.active { display: block; }
 
@@ -181,85 +131,54 @@
     .form-group.full { grid-column: 1 / -1; }
     .form-group label { font-size: 0.85rem; font-weight: 800; color: var(--emerald); }
     .form-control {
-      width: 100%;
-      padding: 10px 12px;
-      border: 1.5px solid var(--border);
-      border-radius: 10px;
-      background: #FCFBF8;
-      font-size: 0.93rem;
-      outline: none;
+      width: 100%; padding: 10px 12px; border: 1.5px solid var(--border);
+      border-radius: 10px; background: #FCFBF8; font-size: 0.93rem; outline: none;
     }
     .form-control:focus { border-color: var(--emerald); background: #fff; }
 
-    .channel-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-      margin-bottom: 14px;
-    }
+    .channel-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 14px; }
     .channel-btn {
-      padding: 12px 10px;
-      border-radius: 13px;
-      border: 2px solid var(--border);
-      background: #FCFBF8;
-      cursor: pointer;
-      text-align: center;
-      font-weight: 800;
+      padding: 12px 10px; border-radius: 13px; border: 2px solid var(--border);
+      background: #FCFBF8; cursor: pointer; text-align: center; font-weight: 800;
     }
     .channel-btn small { display: block; font-size: 0.74rem; font-weight: 600; color: var(--muted); margin-top: 3px; }
     .channel-btn.active { border-color: var(--emerald); background: #EAF6F0; color: var(--emerald); }
 
     .preset-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
     .preset-chip {
-      padding: 6px 11px;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      background: #fff;
-      font-size: 0.78rem;
-      font-weight: 800;
-      color: var(--emerald);
-      cursor: pointer;
+      padding: 6px 11px; border-radius: 999px; border: 1px solid var(--border);
+      background: #fff; font-size: 0.78rem; font-weight: 800; color: var(--emerald); cursor: pointer;
     }
     .preset-chip:hover { background: var(--gold-soft); border-color: var(--gold); }
 
     .live-calc-box {
-      background: #F4F9F6;
-      border: 1.5px solid #B7D8C7;
-      border-radius: 13px;
-      padding: 14px;
-      margin: 14px 0;
-      font-size: 0.87rem;
+      background: #F4F9F6; border: 1.5px solid #B7D8C7;
+      border-radius: 13px; padding: 14px; margin: 14px 0; font-size: 0.87rem;
     }
     .calc-line {
-      display: flex;
-      justify-content: space-between;
-      padding: 4px 0;
-      border-bottom: 1px dashed rgba(11,59,45,0.12);
+      display: flex; justify-content: space-between;
+      padding: 4px 0; border-bottom: 1px dashed rgba(11,59,45,0.12);
     }
     .calc-line:last-child { border-bottom: none; }
 
     .partner-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 16px; }
-    .partner-card {
-      background: var(--bg);
-      border: 1.5px solid var(--border);
-      border-radius: 15px;
-      padding: 14px;
-    }
+    .partner-card { background: var(--bg); border: 1.5px solid var(--border); border-radius: 15px; padding: 14px; }
     .partner-card h4 {
-      color: var(--emerald);
-      font-size: 1rem;
-      font-weight: 900;
-      margin-bottom: 8px;
-      display: flex;
-      justify-content: space-between;
+      color: var(--emerald); font-size: 1rem; font-weight: 900; margin-bottom: 8px;
+      display: flex; justify-content: space-between;
     }
 
-    .item-row {
-      background: #FCFBF8;
-      border: 1px solid var(--border);
-      border-radius: 13px;
-      padding: 12px;
-      margin-bottom: 9px;
+    .item-row { background: #FCFBF8; border: 1px solid var(--border); border-radius: 13px; padding: 12px; margin-bottom: 9px; }
+
+    .partner-edit-grid { display: grid; grid-template-columns: 1fr 1.2fr 1.5fr auto; gap: 8px; align-items: center; }
+    .wp-edit-grid { display: grid; grid-template-columns: 1.4fr 0.8fr 0.8fr 1fr auto; gap: 8px; align-items: center; }
+
+    .gate-box {
+      background: linear-gradient(135deg, #FFFDF7, #F6EFE0);
+      border: 1.5px solid rgba(200, 160, 63, 0.5);
+      border-radius: 15px;
+      padding: 15px;
+      margin-top: 12px;
     }
 
     .badge-online { background: #E3F2FD; color: #0D47A1; padding: 2px 9px; border-radius: 999px; font-size: 0.74rem; font-weight: 800; }
@@ -267,47 +186,29 @@
     .area-pill { background: var(--gold-soft); color: #8A691B; padding: 2px 9px; border-radius: 999px; font-size: 0.75rem; font-weight: 800; }
 
     .modal-overlay {
-      position: fixed;
-      inset: 0;
-      background: rgba(6, 36, 27, 0.7);
-      z-index: 300;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 14px;
+      position: fixed; inset: 0; background: rgba(6, 36, 27, 0.7);
+      z-index: 300; display: none; align-items: center; justify-content: center; padding: 14px;
     }
     .modal-overlay.open { display: flex; }
-    .modal-box {
-      background: #fff;
-      width: 100%;
-      max-width: 420px;
-      border-radius: 18px;
-      padding: 20px;
-      box-shadow: 0 20px 50px rgba(0,0,0,0.3);
-    }
+    .modal-box { background: #fff; width: 100%; max-width: 420px; border-radius: 18px; padding: 20px; box-shadow: 0 20px 50px rgba(0,0,0,0.3); }
 
     .toast {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      z-index: 400;
-      background: var(--emerald-dark);
-      color: #fff;
-      border: 1px solid var(--gold);
-      padding: 11px 16px;
-      border-radius: 12px;
-      font-weight: 700;
-      font-size: 0.88rem;
-      display: none;
+      position: fixed; bottom: 20px; right: 20px; z-index: 400;
+      background: var(--emerald-dark); color: #fff; border: 1px solid var(--gold);
+      padding: 11px 16px; border-radius: 12px; font-weight: 700; font-size: 0.88rem; display: none;
     }
     .toast.show { display: block; }
 
     @media (max-width: 800px) {
       .kpi-grid { grid-template-columns: repeat(2, 1fr); }
     }
-    @media (max-width: 600px) {
-      .form-grid, .partner-grid, .tabs-grid { grid-template-columns: 1fr; }
+    @media (max-width: 640px) {
+      .form-grid, .partner-grid { grid-template-columns: 1fr; }
       .tabs-grid { grid-template-columns: repeat(2, 1fr); }
+      .partner-edit-grid { grid-template-columns: 1fr 1fr; }
+      .partner-edit-grid .p-email { grid-column: 1 / -1; }
+      .wp-edit-grid { grid-template-columns: 1fr 1fr; }
+      .wp-edit-grid .wp-label { grid-column: 1 / -1; }
     }
   </style>
 </head>
@@ -326,7 +227,7 @@
   </div>
 
   <div class="wrap">
-    <!-- Secure Login Card (Zero hardcoded emails/names) -->
+    <!-- Login -->
     <div id="loginView" class="card login-card">
       <h2 style="color:var(--emerald); font-weight:900; margin-bottom:6px; text-align:center;">تسجيل الدخول</h2>
       <p style="color:var(--muted); font-size:0.86rem; text-align:center; margin-bottom:16px;">مخصص للحسابات المصرح لها فقط عبر Firebase Authentication.</p>
@@ -342,33 +243,19 @@
       <button type="button" id="loginSubmitBtn" class="btn btn-emerald" style="width:100%;" onclick="doLogin()">دخول آمن</button>
     </div>
 
-    <!-- Authenticated Dashboard -->
+    <!-- Dashboard -->
     <div id="dashView" style="display:none;">
       <div id="setupAlertBanner" class="setup-alert">
-        ⚠️ خطوة تهيئة لمرة واحدة: افتح تبويب <strong>⚙️ الإعدادات</strong> لتثبيت أسماء الشركاء ونسبة العمولة في قاعدة البيانات السحابية (بعد الحفظ سيختفي هذا التنبيه وتنحصر الإعدادات بالمدير فقط).
+        ⚠️ خطوة تهيئة: افتح تبويب <strong>⚙️ الإعدادات</strong> لتثبيت أسماء الشركاء ونسبة العمولة في السحابة.
       </div>
 
-      <!-- KPIs -->
       <div class="kpi-grid">
-        <div class="kpi-card">
-          <div class="kpi-label">إجمالي المبيعات</div>
-          <div class="kpi-val" id="kpiTotalRev">0</div>
-        </div>
-        <div class="kpi-card highlight">
-          <div class="kpi-label">إجمالي صافي الربح</div>
-          <div class="kpi-val" id="kpiTotalProfit">0</div>
-        </div>
-        <div class="kpi-card">
-          <div class="kpi-label">رأس المال المسترد</div>
-          <div class="kpi-val" id="kpiRecoveredCap">0</div>
-        </div>
-        <div class="kpi-card">
-          <div class="kpi-label">المخزون المتبقي</div>
-          <div class="kpi-val" id="kpiStockLeft">0</div>
-        </div>
+        <div class="kpi-card"><div class="kpi-label">إجمالي المبيعات</div><div class="kpi-val" id="kpiTotalRev">0</div></div>
+        <div class="kpi-card highlight"><div class="kpi-label">إجمالي صافي الربح</div><div class="kpi-val" id="kpiTotalProfit">0</div></div>
+        <div class="kpi-card"><div class="kpi-label">رأس المال المسترد</div><div class="kpi-val" id="kpiRecoveredCap">0</div></div>
+        <div class="kpi-card"><div class="kpi-label">المخزون المتبقي</div><div class="kpi-val" id="kpiStockLeft">0</div></div>
       </div>
 
-      <!-- Navigation Tabs -->
       <div class="tabs-grid">
         <button type="button" class="tab-btn active" data-tab="tabSale" onclick="switchTab('tabSale')">➕ تسجيل بيع</button>
         <button type="button" class="tab-btn" data-tab="tabPharmacies" onclick="switchTab('tabPharmacies')">🏥 الصيدليات</button>
@@ -378,7 +265,7 @@
         <button type="button" class="tab-btn" id="tabSettingsBtn" data-tab="tabSettings" onclick="switchTab('tabSettings')" style="display:none;">⚙️ الإعدادات (المدير)</button>
       </div>
 
-      <!-- TAB 1: Record Sale -->
+      <!-- TAB 1: Sale -->
       <div class="card tab-panel active" id="tabSale">
         <div class="channel-grid">
           <button type="button" class="channel-btn active" id="chOnlineBtn" onclick="setSaleChannel('online')">
@@ -394,38 +281,16 @@
         <div class="preset-row" id="salePresetsRow"></div>
 
         <div class="form-grid">
-          <div class="form-group">
-            <label>الشريك البائع</label>
-            <select id="salePartnerSelect" class="form-control" onchange="updateSaleLivePreview()"></select>
-          </div>
-          <div class="form-group">
-            <label>التاريخ</label>
-            <input type="date" id="saleDateInput" class="form-control" />
-          </div>
-          <div class="form-group">
-            <label>عدد القطع المدفوعة</label>
-            <input type="number" id="salePaidQty" class="form-control" min="1" value="1" oninput="syncPriceFromUnit()" />
-          </div>
-          <div class="form-group">
-            <label>عدد القطع المجانية (بونص)</label>
-            <input type="number" id="saleFreeQty" class="form-control" min="0" value="0" oninput="updateSaleLivePreview()" />
-          </div>
-          <div class="form-group">
-            <label id="lblUnitPrice">سعر القطعة الواحدة (ل.س قديمة)</label>
-            <input type="number" id="saleUnitPrice" class="form-control" min="0" step="any" value="0" oninput="syncPriceFromUnit()" />
-          </div>
-          <div class="form-group">
-            <label id="lblTotalPrice">الإجمالي الكلي للفاتورة (ل.س قديمة)</label>
-            <input type="number" id="saleTotalPrice" class="form-control" min="0" step="any" value="0" oninput="syncPriceFromTotal()" />
-          </div>
-          <div class="form-group full">
-            <label>اسم الزبون / الصيدلية أو ملاحظات (اختياري)</label>
-            <input type="text" id="saleNotesInput" class="form-control" placeholder="ملاحظة اختيارية..." />
-          </div>
+          <div class="form-group"><label>الشريك البائع</label><select id="salePartnerSelect" class="form-control" onchange="updateSaleLivePreview()"></select></div>
+          <div class="form-group"><label>التاريخ</label><input type="date" id="saleDateInput" class="form-control" /></div>
+          <div class="form-group"><label>عدد القطع المدفوعة</label><input type="number" id="salePaidQty" class="form-control" min="1" value="1" oninput="syncPriceFromUnit()" /></div>
+          <div class="form-group"><label>عدد القطع المجانية (بونص)</label><input type="number" id="saleFreeQty" class="form-control" min="0" value="0" oninput="updateSaleLivePreview()" /></div>
+          <div class="form-group"><label id="lblUnitPrice">سعر القطعة الواحدة (ل.س قديمة)</label><input type="number" id="saleUnitPrice" class="form-control" min="0" step="any" value="0" oninput="syncPriceFromUnit()" /></div>
+          <div class="form-group"><label id="lblTotalPrice">الإجمالي الكلي للفاتورة (ل.س قديمة)</label><input type="number" id="saleTotalPrice" class="form-control" min="0" step="any" value="0" oninput="syncPriceFromTotal()" /></div>
+          <div class="form-group full"><label>اسم الزبون / الصيدلية أو ملاحظات (اختياري)</label><input type="text" id="saleNotesInput" class="form-control" placeholder="ملاحظة اختيارية..." /></div>
         </div>
 
         <div class="live-calc-box" id="saleLivePreview"></div>
-
         <button type="button" class="btn btn-emerald" style="width:100%;" onclick="saveSaleRecord()">💾 حفظ عملية البيع ومزامنتها</button>
       </div>
 
@@ -434,22 +299,10 @@
         <h3 id="pharmaFormTitle" style="color:var(--emerald); margin-bottom:12px;">إضافة صيدلية معتمدة</h3>
         <input type="hidden" id="editPharmaId" value="" />
         <div class="form-grid">
-          <div class="form-group">
-            <label>اسم الصيدلية *</label>
-            <input type="text" id="phNameInput" class="form-control" />
-          </div>
-          <div class="form-group">
-            <label>الحي / المنطقة *</label>
-            <input type="text" id="phDistrictInput" class="form-control" />
-          </div>
-          <div class="form-group full">
-            <label>العنوان التفصيلي</label>
-            <input type="text" id="phAddressInput" class="form-control" />
-          </div>
-          <div class="form-group">
-            <label>رقم الهاتف (اختياري)</label>
-            <input type="text" id="phPhoneInput" class="form-control" dir="ltr" />
-          </div>
+          <div class="form-group"><label>اسم الصيدلية *</label><input type="text" id="phNameInput" class="form-control" /></div>
+          <div class="form-group"><label>الحي / المنطقة *</label><input type="text" id="phDistrictInput" class="form-control" /></div>
+          <div class="form-group full"><label>العنوان التفصيلي</label><input type="text" id="phAddressInput" class="form-control" /></div>
+          <div class="form-group"><label>رقم الهاتف (اختياري)</label><input type="text" id="phPhoneInput" class="form-control" dir="ltr" /></div>
           <div class="form-group">
             <label>رابط خرائط غوغل</label>
             <div style="display:flex; gap:6px;">
@@ -462,17 +315,14 @@
           <button type="button" class="btn btn-emerald" style="flex:1;" onclick="savePharmacy()">حفظ الصيدلية</button>
           <button type="button" class="btn btn-outline-dark" id="cancelPharmaEditBtn" style="display:none;" onclick="resetPharmaForm()">إلغاء التعديل</button>
         </div>
-
         <h4 style="color:var(--emerald); margin-bottom:10px;">الصيدليات المضافة حالياً (<span id="adminPharmaCount">0</span>)</h4>
         <div id="adminPharmaciesList"></div>
       </div>
 
-      <!-- TAB 3: Sales History -->
+      <!-- TAB 3: History -->
       <div class="card tab-panel" id="tabHistory">
         <div class="form-grid" style="margin-bottom:12px;">
-          <div class="form-group" style="margin-bottom:0;">
-            <select id="histFilterPartner" class="form-control" onchange="renderSalesHistory()"></select>
-          </div>
+          <div class="form-group" style="margin-bottom:0;"><select id="histFilterPartner" class="form-control" onchange="renderSalesHistory()"></select></div>
           <div class="form-group" style="margin-bottom:0;">
             <select id="histFilterChannel" class="form-control" onchange="renderSalesHistory()">
               <option value="all">كل القنوات</option>
@@ -498,18 +348,9 @@
       <div class="card tab-panel" id="tabExpenses">
         <h3 style="color:var(--emerald); margin-bottom:12px;">تسجيل مصروف مشترك</h3>
         <div class="form-grid">
-          <div class="form-group">
-            <label>وصف المصروف</label>
-            <input type="text" id="expDescInput" class="form-control" />
-          </div>
-          <div class="form-group">
-            <label id="lblExpAmount">المبلغ (ل.س قديمة)</label>
-            <input type="number" id="expAmountInput" class="form-control" min="1" step="any" />
-          </div>
-          <div class="form-group full">
-            <label>من دفعه من جيبه؟</label>
-            <select id="expPayerSelect" class="form-control"></select>
-          </div>
+          <div class="form-group"><label>وصف المصروف</label><input type="text" id="expDescInput" class="form-control" /></div>
+          <div class="form-group"><label id="lblExpAmount">المبلغ (ل.س قديمة)</label><input type="number" id="expAmountInput" class="form-control" min="1" step="any" /></div>
+          <div class="form-group full"><label>من دفعه من جيبه؟</label><select id="expPayerSelect" class="form-control"></select></div>
         </div>
         <button type="button" class="btn btn-emerald" style="width:100%; margin-bottom:16px;" onclick="addExpense()">حفظ المصروف</button>
         <div id="expensesList"></div>
@@ -519,26 +360,11 @@
       <div class="card tab-panel" id="tabSettings">
         <h3 style="color:var(--emerald); margin-bottom:12px;">⚙️ الإعدادات العامة والمالية (للمدير فقط)</h3>
         <div class="form-grid">
-          <div class="form-group">
-            <label>رقم الواتساب (دولي بدون أصفار)</label>
-            <input type="text" id="setWaInput" class="form-control" dir="ltr" />
-          </div>
-          <div class="form-group">
-            <label>بريد المدير الرئيسي</label>
-            <input type="email" id="setAdminEmail" class="form-control" dir="ltr" />
-          </div>
-          <div class="form-group">
-            <label>المخزون الابتدائي (قطعة)</label>
-            <input type="number" id="setInitStock" class="form-control" min="0" />
-          </div>
-          <div class="form-group">
-            <label>رأس مال القطعة (ل.س قديمة)</label>
-            <input type="number" id="setUnitCost" class="form-control" min="0" step="any" />
-          </div>
-          <div class="form-group">
-            <label>نسبة عمولة البيع الميداني (%)</label>
-            <input type="number" id="setCommRate" class="form-control" min="0" max="100" step="any" />
-          </div>
+          <div class="form-group"><label>رقم الواتساب (دولي بدون أصفار)</label><input type="text" id="setWaInput" class="form-control" dir="ltr" /></div>
+          <div class="form-group"><label>بريد المدير الرئيسي</label><input type="email" id="setAdminEmail" class="form-control" dir="ltr" /></div>
+          <div class="form-group"><label>المخزون الابتدائي (قطعة)</label><input type="number" id="setInitStock" class="form-control" min="0" /></div>
+          <div class="form-group"><label>رأس مال القطعة (ل.س قديمة)</label><input type="number" id="setUnitCost" class="form-control" min="0" step="any" /></div>
+          <div class="form-group"><label>نسبة عمولة البيع الميداني (%)</label><input type="number" id="setCommRate" class="form-control" min="0" max="100" step="any" /></div>
           <div class="form-group">
             <label>طريقة احتساب العمولة الميدانية</label>
             <select id="setCommBase" class="form-control">
@@ -560,11 +386,25 @@
         <div class="form-grid" id="retailPriceEditors"></div>
 
         <hr style="border:none; border-top:1px solid var(--border); margin:16px 0;" />
-        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
-          <h4 style="color:var(--emerald);">📦 أزرار اختصارات الجملة (داخل لوحة البيع فقط)</h4>
-          <button type="button" class="btn btn-outline-dark btn-sm" onclick="addWholesalePresetRowUI()">+ إضافة اختصار</button>
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+          <h4 style="color:var(--emerald);">📦 باقات الجملة (للوحة البيع وبوابة الصيدليات)</h4>
+          <button type="button" class="btn btn-outline-dark btn-sm" onclick="addWholesalePresetRowUI()">+ إضافة باقة</button>
         </div>
+        <p style="font-size:0.8rem; color:var(--muted); margin-bottom:10px;">الباقات المضافة هنا تظهر كاختصارات سريعة في لوحة البيع، وتُعرض أيضاً للصيدليات داخل صفحة <code>pharma.html</code> بعد إدخال كود الدعوة.</p>
         <div id="wholesalePresetsEditor"></div>
+
+        <div class="gate-box">
+          <h4 style="color:var(--emerald); margin-bottom:6px;">🔐 كود بوابة الصيدليات الآمنة (pharma.html)</h4>
+          <p style="font-size:0.8rem; color:var(--muted); margin-bottom:10px;">عند تغيير الكود وحفظ الإعدادات، يتوقف الكود القديم تلقائياً ويُفعّل الكود الجديد فوراً.</p>
+          <div class="form-group" style="margin-bottom:10px;">
+            <label>كود الدعوة الحالي (بدون الرمز /)</label>
+            <input type="text" id="setPharmaGateCode" class="form-control" dir="ltr" autocomplete="off" placeholder="أدخل كود الدعوة الخاص بالصيدليات" />
+          </div>
+          <div id="gateShareActions" style="display:none; gap:8px; flex-wrap:wrap;">
+            <button type="button" class="btn btn-gold btn-sm" onclick="copyPharmaDirectLink()">🔗 نسخ رابط الدخول المباشر للصيدلي</button>
+            <button type="button" class="btn btn-outline-dark btn-sm" onclick="copyPharmaCodeOnly()">🔑 نسخ الكود فقط</button>
+          </div>
+        </div>
 
         <hr style="border:none; border-top:1px solid var(--border); margin:16px 0;" />
         <h4 style="color:var(--emerald); margin-bottom:8px;">🖼️ صورة المنتج الرئيسية في المتجر</h4>
@@ -576,7 +416,7 @@
           </div>
         </div>
 
-        <button type="button" class="btn btn-emerald" style="width:100%;" onclick="saveAllSettings()">💾 حفظ ومزامنة الإعدادات</button>
+        <button type="button" class="btn btn-emerald" style="width:100%;" onclick="saveAllSettings()">💾 حفظ ومزامنة الإعدادات وبوابة الصيدليات</button>
       </div>
     </div>
   </div>
@@ -626,6 +466,7 @@
     let publicState = { waNumber: '', customPhoto: '', products: deepCopy(DEFAULT_PUBLIC_PRODUCTS), pharmacies: [] };
     let privateState = {
       adminEmail: '',
+      pharmaGateCode: '',
       partners: [],
       wholesalePresets: [],
       settings: { initialStock: 0, unitCost: 0, commRate: 0, commBase: 'profit' },
@@ -640,7 +481,6 @@
     let confirmCallback = null;
 
     function deepCopy(o) { return JSON.parse(JSON.stringify(o)); }
-
     function escapeHtml(s) {
       return String(s || '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
     }
@@ -656,22 +496,13 @@
     }
 
     function getActivePartners() {
-      if (Array.isArray(privateState.partners) && privateState.partners.length) {
-        return privateState.partners;
-      }
-      const seen = new Set();
-      const inferred = [];
+      if (Array.isArray(privateState.partners) && privateState.partners.length) return privateState.partners;
+      const seen = new Set(), inferred = [];
       [...(privateState.sales || []), ...(privateState.settlements || [])].forEach(x => {
-        if (x.partnerId && !seen.has(x.partnerId)) {
-          seen.add(x.partnerId);
-          inferred.push({ id: x.partnerId, name: x.partnerId, email: '' });
-        }
+        if (x.partnerId && !seen.has(x.partnerId)) { seen.add(x.partnerId); inferred.push({ id: x.partnerId, name: x.partnerId, email: '' }); }
       });
       (privateState.expenses || []).forEach(x => {
-        if (x.payerId && !seen.has(x.payerId)) {
-          seen.add(x.payerId);
-          inferred.push({ id: x.payerId, name: x.payerId, email: '' });
-        }
+        if (x.payerId && !seen.has(x.payerId)) { seen.add(x.payerId); inferred.push({ id: x.payerId, name: x.payerId, email: '' }); }
       });
       if (!inferred.length && currentUserEmail) {
         const prefix = currentUserEmail.split('@')[0];
@@ -691,7 +522,7 @@
 
     function isMainAdmin() {
       if (!currentUserEmail) return false;
-      if (!privateState.adminEmail) return true; // First-time setup mode (enforced server-side by Firestore Rules)
+      if (!privateState.adminEmail) return true;
       return currentUserEmail.toLowerCase() === privateState.adminEmail.toLowerCase();
     }
 
@@ -708,14 +539,8 @@
       return `${fmtNum(Math.round(oldSyp))} ل.س`;
     }
 
-    function toInputMoney(oldSyp) {
-      return adminCurrency === 'new' ? Number((oldSyp / 100).toFixed(2)) : Math.round(oldSyp);
-    }
-
-    function fromInputMoney(val) {
-      const n = parseFloat(val) || 0;
-      return adminCurrency === 'new' ? n * 100 : n;
-    }
+    function toInputMoney(oldSyp) { return adminCurrency === 'new' ? Number((oldSyp / 100).toFixed(2)) : Math.round(oldSyp); }
+    function fromInputMoney(val) { const n = parseFloat(val) || 0; return adminCurrency === 'new' ? n * 100 : n; }
 
     function showToast(msg) {
       const box = document.getElementById('toastBox');
@@ -728,18 +553,13 @@
     function copyText(text, successMsg) {
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(text).then(() => showToast(successMsg)).catch(() => fallbackCopy(text, successMsg));
-      } else {
-        fallbackCopy(text, successMsg);
-      }
+      } else { fallbackCopy(text, successMsg); }
     }
 
     function fallbackCopy(text, successMsg) {
       const ta = document.createElement('textarea');
-      ta.value = text;
-      ta.style.position = 'fixed';
-      ta.style.opacity = '0';
-      document.body.appendChild(ta);
-      ta.select();
+      ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
       try { document.execCommand('copy'); showToast(successMsg); } catch (e) {}
       document.body.removeChild(ta);
     }
@@ -747,7 +567,6 @@
     function openModal(id) { document.getElementById(id).classList.add('open'); }
     function closeModal(id) { document.getElementById(id).classList.remove('open'); }
 
-    /* Cloud Hooks */
     window.setCloudStatus = function(status, text) {
       const badge = document.getElementById('cloudSyncBadge');
       badge.className = 'sync-pill ' + (status === 'ok' ? 'sync-ok' : status === 'busy' ? 'sync-busy' : 'sync-off');
@@ -773,6 +592,7 @@
       if (!data) return;
       privateState = {
         adminEmail: data.adminEmail || '',
+        pharmaGateCode: data.pharmaGateCode || '',
         partners: Array.isArray(data.partners) ? data.partners : [],
         wholesalePresets: Array.isArray(data.wholesalePresets) ? data.wholesalePresets : [],
         settings: {
@@ -788,6 +608,7 @@
       if (currentUserEmail) {
         updateHeaderAndRoles();
         refreshAll();
+        if (document.getElementById('tabSettings').classList.contains('active')) renderSettingsTab();
       }
     };
 
@@ -822,14 +643,9 @@
       const admin = isMainAdmin();
       document.getElementById('loggedUserMeta').innerHTML =
         `${escapeHtml(me ? me.name : currentUserEmail)} <span class="role-badge ${admin ? 'role-admin' : 'role-partner'}">${admin ? '👑 مدير' : '🤝 شريك'}</span>`;
-
       document.getElementById('tabSettingsBtn').style.display = admin ? 'block' : 'none';
-      if (!admin && document.getElementById('tabSettings').classList.contains('active')) {
-        switchTab('tabSale');
-      }
-
-      const needsSetup = !privateState.adminEmail || !privateState.partners.length;
-      document.getElementById('setupAlertBanner').style.display = (needsSetup && admin) ? 'block' : 'none';
+      if (!admin && document.getElementById('tabSettings').classList.contains('active')) switchTab('tabSale');
+      document.getElementById('setupAlertBanner').style.display = ((!privateState.adminEmail || !privateState.partners.length) && admin) ? 'block' : 'none';
     }
 
     async function doLogin() {
@@ -838,31 +654,18 @@
       const errEl = document.getElementById('loginErr');
       const btn = document.getElementById('loginSubmitBtn');
       errEl.style.display = 'none';
-
-      if (!email || !pass) {
-        errEl.textContent = 'أدخل البريد الإلكتروني وكلمة المرور.';
-        errEl.style.display = 'block';
-        return;
-      }
-
-      btn.disabled = true;
-      btn.textContent = 'جاري التحقق...';
+      if (!email || !pass) { errEl.textContent = 'أدخل البريد الإلكتروني وكلمة المرور.'; errEl.style.display = 'block'; return; }
+      btn.disabled = true; btn.textContent = 'جاري التحقق...';
       try {
         await window.firebaseSignIn(email, pass);
         document.getElementById('loginPassword').value = '';
       } catch (err) {
         errEl.textContent = 'بيانات الدخول غير صحيحة أو الحساب غير مصرح له.';
         errEl.style.display = 'block';
-      } finally {
-        btn.disabled = false;
-        btn.textContent = 'دخول آمن';
-      }
+      } finally { btn.disabled = false; btn.textContent = 'دخول آمن'; }
     }
 
-    async function doLogout() {
-      await window.firebaseSignOut();
-      showToast('تم تسجيل الخروج.');
-    }
+    async function doLogout() { await window.firebaseSignOut(); showToast('تم تسجيل الخروج.'); }
 
     function switchTab(tabId) {
       if (tabId === 'tabSettings' && !isMainAdmin()) return;
@@ -892,28 +695,22 @@
       const curSale = document.getElementById('salePartnerSelect').value || (me ? me.id : '');
       const curExp = document.getElementById('expPayerSelect').value || (me ? me.id : '');
       const curHist = document.getElementById('histFilterPartner').value || 'all';
-
       const opts = partners.map(p => `<option value="${escapeHtml(p.id)}">${escapeHtml(p.name)}</option>`).join('');
       document.getElementById('salePartnerSelect').innerHTML = opts;
       document.getElementById('expPayerSelect').innerHTML = opts;
       document.getElementById('histFilterPartner').innerHTML = `<option value="all">كل الشركاء</option>${opts}`;
-
       if (partners.some(p => p.id === curSale)) document.getElementById('salePartnerSelect').value = curSale;
       if (partners.some(p => p.id === curExp)) document.getElementById('expPayerSelect').value = curExp;
       document.getElementById('histFilterPartner').value = curHist;
     }
 
     function renderSalePresets() {
-      const retailBtns = (publicState.products || []).map(p => `
-        <button type="button" class="preset-chip" onclick="applySalePreset(${p.units}, 0, ${p.price})">
-          ${p.units} ${p.units === 1 ? 'قطعة' : 'قطع'} (${fmtNum(p.price)})
-        </button>
-      `);
-      const wholesaleBtns = (privateState.wholesalePresets || []).map(w => `
-        <button type="button" class="preset-chip" onclick="applySalePreset(${w.paid}, ${w.free || 0}, ${w.total})">
-          ${escapeHtml(w.label)} (${fmtNum(w.total)})
-        </button>
-      `);
+      const retailBtns = (publicState.products || []).map(p =>
+        `<button type="button" class="preset-chip" onclick="applySalePreset(${p.units}, 0, ${p.price})">${p.units} ${p.units === 1 ? 'قطعة' : 'قطع'} (${fmtNum(p.price)})</button>`
+      );
+      const wholesaleBtns = (privateState.wholesalePresets || []).map(w =>
+        `<button type="button" class="preset-chip" onclick="applySalePreset(${w.paid}, ${w.free || 0}, ${w.total})">${escapeHtml(w.label)} (${fmtNum(w.total)})</button>`
+      );
       document.getElementById('salePresetsRow').innerHTML = [...retailBtns, ...wholesaleBtns].join('');
     }
 
@@ -946,7 +743,6 @@
       updateSaleLivePreview();
     }
 
-    /* Financial Engine */
     function calcSaleBreakdown(paidQty, freeQty, revenueOld, channel, sellerId) {
       const partners = getActivePartners();
       const count = Math.max(1, partners.length);
@@ -956,19 +752,14 @@
       const cogs = delivered * unitCost;
       const netProfit = revenueOld - cogs;
       let commission = 0;
-
       if (channel === 'inperson' && commRate > 0) {
         const base = privateState.settings.commBase === 'revenue' ? revenueOld : Math.max(0, netProfit);
         commission = base * (commRate / 100);
       }
-
       const pool = netProfit - commission;
       const baseShare = pool / count;
       const shares = {};
-      partners.forEach(p => {
-        shares[p.id] = baseShare + (p.id === sellerId ? commission : 0);
-      });
-
+      partners.forEach(p => { shares[p.id] = baseShare + (p.id === sellerId ? commission : 0); });
       return { delivered, revenue: revenueOld, cogs, netProfit, commission, commRate, shares };
     }
 
@@ -976,42 +767,33 @@
       const partners = getActivePartners();
       const count = Math.max(1, partners.length);
       let totalRev = 0, totalCogs = 0, totalUnitsOut = 0, totalExpenses = 0;
-
       const partnerStats = {};
       partners.forEach(p => {
         partnerStats[p.id] = { id: p.id, name: p.name, unitsSold: 0, profitEarned: 0, expensePaid: 0, expenseShare: 0, settled: 0, netDue: 0 };
       });
-
       privateState.sales.forEach(s => {
         const b = calcSaleBreakdown(s.paidQty, s.freeQty, s.totalPrice, s.channel, s.partnerId);
-        totalRev += b.revenue;
-        totalCogs += b.cogs;
-        totalUnitsOut += b.delivered;
+        totalRev += b.revenue; totalCogs += b.cogs; totalUnitsOut += b.delivered;
         if (partnerStats[s.partnerId]) partnerStats[s.partnerId].unitsSold += b.delivered;
-        partners.forEach(p => {
-          partnerStats[p.id].profitEarned += (b.shares[p.id] || 0);
-        });
+        partners.forEach(p => { partnerStats[p.id].profitEarned += (b.shares[p.id] || 0); });
       });
-
       privateState.expenses.forEach(e => {
         totalExpenses += e.amount;
         if (partnerStats[e.payerId]) partnerStats[e.payerId].expensePaid += e.amount;
         partners.forEach(p => { partnerStats[p.id].expenseShare += e.amount / count; });
       });
-
-      privateState.settlements.forEach(st => {
-        if (partnerStats[st.partnerId]) partnerStats[st.partnerId].settled += st.amount;
-      });
-
+      privateState.settlements.forEach(st => { if (partnerStats[st.partnerId]) partnerStats[st.partnerId].settled += st.amount; });
       partners.forEach(p => {
         const st = partnerStats[p.id];
         st.netDue = (st.profitEarned - st.expenseShare + st.expensePaid) - st.settled;
       });
-
-      const totalNetProfit = (totalRev - totalCogs) - totalExpenses;
-      const stockLeft = (Number(privateState.settings.initialStock) || 0) - totalUnitsOut;
-
-      return { totalRev, totalCogs, totalExpenses, totalNetProfit, totalUnitsOut, stockLeft, partnerStats };
+      return {
+        totalRev, totalCogs, totalExpenses,
+        totalNetProfit: (totalRev - totalCogs) - totalExpenses,
+        totalUnitsOut,
+        stockLeft: (Number(privateState.settings.initialStock) || 0) - totalUnitsOut,
+        partnerStats
+      };
     }
 
     function refreshAll() {
@@ -1020,14 +802,12 @@
       const rate = Number(privateState.settings.commRate) || 0;
       document.getElementById('inpersonRuleSub').textContent = rate > 0
         ? `عمولة ${rate}% للبائع + الباقي يُقسم بالتساوي`
-        : 'عمولة للبائع (تُضبط من الإعدادات) + الباقي بالتساوي';
-
+        : 'عمولة للبائع + الباقي بالتساوي';
       const f = computeTotals();
       document.getElementById('kpiTotalRev').textContent = fmtMoney(f.totalRev);
       document.getElementById('kpiTotalProfit').textContent = fmtMoney(f.totalNetProfit);
       document.getElementById('kpiRecoveredCap').textContent = fmtMoney(f.totalCogs);
       document.getElementById('kpiStockLeft').textContent = `${fmtNum(f.stockLeft)} قطعة`;
-
       updateSaleLivePreview();
       renderAdminPharmacies();
       renderSalesHistory();
@@ -1043,14 +823,12 @@
       const sellerId = document.getElementById('salePartnerSelect').value || (partners[0] ? partners[0].id : '');
       const b = calcSaleBreakdown(paid, free, totalOld, saleChannel, sellerId);
       const effUnit = b.delivered > 0 ? totalOld / b.delivered : 0;
-
       const sharesHtml = partners.map(p => `
         <div class="calc-line">
           <span>نصيب ${escapeHtml(p.name)}${p.id === sellerId && saleChannel === 'inperson' && b.commRate > 0 ? ` (شامل ${b.commRate}%)` : ''}:</span>
           <strong>${fmtMoney(b.shares[p.id] || 0)}</strong>
         </div>
       `).join('');
-
       document.getElementById('saleLivePreview').innerHTML = `
         <div class="calc-line"><span>القطع الخارجة من المخزون:</span><strong>${b.delivered} قطعة (${paid} مدفوعة + ${free} مجانية)</strong></div>
         <div class="calc-line"><span>السعر الفعلي للقطعة:</span><strong>${fmtMoney(effUnit)}</strong></div>
@@ -1069,30 +847,17 @@
       const date = document.getElementById('saleDateInput').value || new Date().toISOString().slice(0, 10);
       const notes = document.getElementById('saleNotesInput').value.trim();
       const me = getCurrentPartnerObj();
-
       if (totalPrice <= 0) { showToast('أدخل مبلغ بيع صحيح.'); return; }
-
       const nextSales = [{
-        id: 'sale_' + Date.now(),
-        date,
-        partnerId,
+        id: 'sale_' + Date.now(), date, partnerId,
         recordedBy: me ? me.name : currentUserEmail,
-        channel: saleChannel,
-        paidQty,
-        freeQty,
-        unitPrice: totalPrice / paidQty,
-        totalPrice,
-        notes
+        channel: saleChannel, paidQty, freeQty,
+        unitPrice: totalPrice / paidQty, totalPrice, notes
       }, ...privateState.sales];
-
       const ok = await window.saveOperationalPrivate({ sales: nextSales });
-      if (ok) {
-        document.getElementById('saleNotesInput').value = '';
-        showToast('تم تسجيل البيعة ومزامنتها!');
-      }
+      if (ok) { document.getElementById('saleNotesInput').value = ''; showToast('تم تسجيل البيعة ومزامنتها!'); }
     }
 
-    /* Pharmacies */
     function renderAdminPharmacies() {
       document.getElementById('adminPharmaCount').textContent = publicState.pharmacies.length;
       const wrap = document.getElementById('adminPharmaciesList');
@@ -1122,9 +887,7 @@
       const address = document.getElementById('phAddressInput').value.trim();
       const phone = document.getElementById('phPhoneInput').value.trim();
       const mapUrl = document.getElementById('phMapInput').value.trim();
-
       if (!name || !district) { showToast('أدخل اسم الصيدلية والحي.'); return; }
-
       const nextList = deepCopy(publicState.pharmacies);
       if (id) {
         const idx = nextList.findIndex(p => p.id === id);
@@ -1133,10 +896,7 @@
         nextList.unshift({ id: 'ph_' + Date.now(), name, district, address, phone, mapUrl });
       }
       const ok = await window.savePharmaciesCloud(nextList);
-      if (ok) {
-        resetPharmaForm();
-        showToast(id ? 'تم تحديث الصيدلية!' : 'تمت إضافة الصيدلية وظهرت في المتجر!');
-      }
+      if (ok) { resetPharmaForm(); showToast(id ? 'تم تحديث الصيدلية!' : 'تمت إضافة الصيدلية!'); }
     }
 
     function editPharmacy(id) {
@@ -1153,12 +913,7 @@
     }
 
     function resetPharmaForm() {
-      document.getElementById('editPharmaId').value = '';
-      document.getElementById('phNameInput').value = '';
-      document.getElementById('phDistrictInput').value = '';
-      document.getElementById('phAddressInput').value = '';
-      document.getElementById('phPhoneInput').value = '';
-      document.getElementById('phMapInput').value = '';
+      ['editPharmaId','phNameInput','phDistrictInput','phAddressInput','phPhoneInput','phMapInput'].forEach(id => document.getElementById(id).value = '');
       document.getElementById('pharmaFormTitle').textContent = 'إضافة صيدلية معتمدة';
       document.getElementById('cancelPharmaEditBtn').style.display = 'none';
     }
@@ -1166,8 +921,7 @@
     function askDeletePharmacy(id) {
       const p = publicState.pharmacies.find(x => x.id === id);
       openConfirm('حذف صيدلية', `هل تريد حذف "${p ? p.name : ''}"؟`, async () => {
-        const nextList = publicState.pharmacies.filter(x => x.id !== id);
-        const ok = await window.savePharmaciesCloud(nextList);
+        const ok = await window.savePharmaciesCloud(publicState.pharmacies.filter(x => x.id !== id));
         if (ok) showToast('تم حذف الصيدلية.');
       });
     }
@@ -1184,20 +938,13 @@
       );
     }
 
-    /* Sales History */
     function renderSalesHistory() {
       const partners = getActivePartners();
       const fPartner = document.getElementById('histFilterPartner').value;
       const fChannel = document.getElementById('histFilterChannel').value;
-      const list = privateState.sales.filter(s =>
-        (fPartner === 'all' || s.partnerId === fPartner) &&
-        (fChannel === 'all' || s.channel === fChannel)
-      );
+      const list = privateState.sales.filter(s => (fPartner === 'all' || s.partnerId === fPartner) && (fChannel === 'all' || s.channel === fChannel));
       const wrap = document.getElementById('salesHistoryList');
-      if (!list.length) {
-        wrap.innerHTML = `<p style="text-align:center; color:var(--muted); padding:16px;">لا توجد مبيعات مسجلة.</p>`;
-        return;
-      }
+      if (!list.length) { wrap.innerHTML = `<p style="text-align:center; color:var(--muted); padding:16px;">لا توجد مبيعات مسجلة.</p>`; return; }
       wrap.innerHTML = list.map(s => {
         const p = partners.find(x => x.id === s.partnerId);
         const b = calcSaleBreakdown(s.paidQty, s.freeQty, s.totalPrice, s.channel, s.partnerId);
@@ -1206,9 +953,7 @@
             <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:6px;">
               <div>
                 <strong style="color:var(--emerald);">${escapeHtml(p ? p.name : s.partnerId)}</strong>
-                <span class="${s.channel === 'online' ? 'badge-online' : 'badge-inperson'}" style="margin-right:6px;">
-                  ${s.channel === 'online' ? '🌐 إنترنت' : '🤝 ميداني'}
-                </span>
+                <span class="${s.channel === 'online' ? 'badge-online' : 'badge-inperson'}" style="margin-right:6px;">${s.channel === 'online' ? '🌐 إنترنت' : '🤝 ميداني'}</span>
                 <span style="font-size:0.8rem; color:var(--muted); margin-right:6px;">${escapeHtml(s.date)}</span>
               </div>
               <button type="button" class="btn btn-danger btn-sm" onclick="askDeleteSale('${s.id}')">حذف / تراجع</button>
@@ -1227,13 +972,11 @@
 
     function askDeleteSale(id) {
       openConfirm('حذف عملية بيع', 'سيتم حذف العملية وإعادة الكمية للمخزون وتصحيح الأرصدة. متابعة؟', async () => {
-        const nextSales = privateState.sales.filter(s => s.id !== id);
-        const ok = await window.saveOperationalPrivate({ sales: nextSales });
+        const ok = await window.saveOperationalPrivate({ sales: privateState.sales.filter(s => s.id !== id) });
         if (ok) showToast('تم الحذف وإعادة ضبط الأرصدة.');
       });
     }
 
-    /* Balances */
     function renderBalancesTab(f) {
       const partners = getActivePartners();
       document.getElementById('partnersBalanceGrid').innerHTML = partners.map(p => {
@@ -1283,21 +1026,14 @@
       const amtOld = fromInputMoney(document.getElementById('settleAmtInput').value);
       const note = document.getElementById('settleNoteInput').value.trim();
       if (amtOld <= 0) { showToast('أدخل مبلغاً صحيحاً.'); return; }
-      const nextList = [{
-        id: 'set_' + Date.now(),
-        partnerId,
-        amount: amtOld,
-        note,
-        date: new Date().toISOString().slice(0, 10)
-      }, ...privateState.settlements];
+      const nextList = [{ id: 'set_' + Date.now(), partnerId, amount: amtOld, note, date: new Date().toISOString().slice(0, 10) }, ...privateState.settlements];
       const ok = await window.saveOperationalPrivate({ settlements: nextList });
       if (ok) { closeModal('settleModal'); showToast('تم تسجيل التسليم.'); }
     }
 
     function askDeleteSettlement(id) {
       openConfirm('حذف تسليم', 'هل تريد التراجع عن هذا التسليم؟', async () => {
-        const nextList = privateState.settlements.filter(x => x.id !== id);
-        const ok = await window.saveOperationalPrivate({ settlements: nextList });
+        const ok = await window.saveOperationalPrivate({ settlements: privateState.settlements.filter(x => x.id !== id) });
         if (ok) showToast('تم حذف التسليم.');
       });
     }
@@ -1311,20 +1047,14 @@
       txt += `🏦 رأس المال المسترد: *${fmtMoney(f.totalCogs)}*\n`;
       txt += `🧾 المصاريف المشتركة: *${fmtMoney(f.totalExpenses)}*\n`;
       txt += `✨ صافي الربح الكلي: *${fmtMoney(f.totalNetProfit)}*\n\n👥 *الرصيد المستحق لكل شريك:*\n`;
-      partners.forEach(p => {
-        txt += `• ${p.name}: *${fmtMoney((f.partnerStats[p.id] || {}).netDue || 0)}*\n`;
-      });
+      partners.forEach(p => { txt += `• ${p.name}: *${fmtMoney((f.partnerStats[p.id] || {}).netDue || 0)}*\n`; });
       copyText(txt, 'تم نسخ ملخص الأرصدة!');
     }
 
-    /* Expenses */
     function renderExpensesTab() {
       const partners = getActivePartners();
       const wrap = document.getElementById('expensesList');
-      if (!privateState.expenses.length) {
-        wrap.innerHTML = `<p style="text-align:center; color:var(--muted); padding:14px;">لا توجد مصاريف مسجلة.</p>`;
-        return;
-      }
+      if (!privateState.expenses.length) { wrap.innerHTML = `<p style="text-align:center; color:var(--muted); padding:14px;">لا توجد مصاريف مسجلة.</p>`; return; }
       wrap.innerHTML = privateState.expenses.map(e => {
         const p = partners.find(x => x.id === e.payerId);
         return `
@@ -1344,25 +1074,14 @@
       const amount = fromInputMoney(document.getElementById('expAmountInput').value);
       const payerId = document.getElementById('expPayerSelect').value;
       if (!desc || amount <= 0) { showToast('أدخل الوصف والمبلغ.'); return; }
-      const nextList = [{
-        id: 'exp_' + Date.now(),
-        desc,
-        amount,
-        payerId,
-        date: new Date().toISOString().slice(0, 10)
-      }, ...privateState.expenses];
+      const nextList = [{ id: 'exp_' + Date.now(), desc, amount, payerId, date: new Date().toISOString().slice(0, 10) }, ...privateState.expenses];
       const ok = await window.saveOperationalPrivate({ expenses: nextList });
-      if (ok) {
-        document.getElementById('expDescInput').value = '';
-        document.getElementById('expAmountInput').value = '';
-        showToast('تم تسجيل المصروف.');
-      }
+      if (ok) { document.getElementById('expDescInput').value = ''; document.getElementById('expAmountInput').value = ''; showToast('تم تسجيل المصروف.'); }
     }
 
     function askDeleteExpense(id) {
       openConfirm('حذف مصروف', 'هل تريد حذف هذا المصروف؟', async () => {
-        const nextList = privateState.expenses.filter(x => x.id !== id);
-        const ok = await window.saveOperationalPrivate({ expenses: nextList });
+        const ok = await window.saveOperationalPrivate({ expenses: privateState.expenses.filter(x => x.id !== id) });
         if (ok) showToast('تم حذف المصروف.');
       });
     }
@@ -1377,13 +1096,14 @@
       document.getElementById('setCommRate').value = privateState.settings.commRate || 0;
       document.getElementById('setCommBase').value = privateState.settings.commBase || 'profit';
 
-      // Partners editor
-      const pWrap = document.getElementById('partnersEditorList');
-      const partners = getActivePartners();
-      pWrap.innerHTML = '';
-      partners.forEach(p => addPartnerRowUI(p));
+      const gateCode = privateState.pharmaGateCode || '';
+      document.getElementById('setPharmaGateCode').value = gateCode;
+      document.getElementById('gateShareActions').style.display = gateCode ? 'flex' : 'none';
 
-      // Retail packages editor
+      const pWrap = document.getElementById('partnersEditorList');
+      pWrap.innerHTML = '';
+      getActivePartners().forEach(p => addPartnerRowUI(p));
+
       document.getElementById('retailPriceEditors').innerHTML = publicState.products.map((p, i) => `
         <div class="form-group">
           <label>${escapeHtml(p.name)}</label>
@@ -1391,7 +1111,6 @@
         </div>
       `).join('');
 
-      // Wholesale quick presets editor (stored in private Firestore doc only)
       const wWrap = document.getElementById('wholesalePresetsEditor');
       wWrap.innerHTML = '';
       (privateState.wholesalePresets || []).forEach(w => addWholesalePresetRowUI(w));
@@ -1402,11 +1121,11 @@
       const div = document.createElement('div');
       div.className = 'item-row partner-edit-row';
       div.innerHTML = `
-        <div style="display:grid; grid-template-columns:1fr 1.2fr 1.4fr auto; gap:8px; align-items:center;">
-          <input type="text" class="form-control p-id" dir="ltr" placeholder="المعرّف (مثل ayham)" value="${escapeHtml(p.id)}" />
+        <div class="partner-edit-grid">
+          <input type="text" class="form-control p-id" dir="ltr" placeholder="المعرّف (ayham)" value="${escapeHtml(p.id)}" />
           <input type="text" class="form-control p-name" placeholder="اسم الشريك" value="${escapeHtml(p.name)}" />
           <input type="email" class="form-control p-email" dir="ltr" placeholder="البريد الإلكتروني" value="${escapeHtml(p.email)}" />
-          <button type="button" class="btn btn-danger btn-sm" onclick="this.closest('.partner-edit-row').remove()">×</button>
+          <button type="button" class="btn btn-danger btn-sm" onclick="this.closest('.partner-edit-row').remove()">حذف ×</button>
         </div>
       `;
       wrap.appendChild(div);
@@ -1417,15 +1136,29 @@
       const div = document.createElement('div');
       div.className = 'item-row wp-edit-row';
       div.innerHTML = `
-        <div style="display:grid; grid-template-columns:1.4fr 0.8fr 0.8fr 1fr auto; gap:8px; align-items:center;">
-          <input type="text" class="form-control wp-label" placeholder="اسم الزر" value="${escapeHtml(w.label)}" />
+        <div class="wp-edit-grid">
+          <input type="text" class="form-control wp-label" placeholder="اسم الباقة (مثل: دستة جملة)" value="${escapeHtml(w.label)}" />
           <input type="number" class="form-control wp-paid" min="1" placeholder="مدفوع" value="${w.paid || ''}" />
           <input type="number" class="form-control wp-free" min="0" placeholder="مجاني" value="${w.free || 0}" />
           <input type="number" class="form-control wp-total" min="0" placeholder="الإجمالي" value="${w.total || ''}" />
-          <button type="button" class="btn btn-danger btn-sm" onclick="this.closest('.wp-edit-row').remove()">×</button>
+          <button type="button" class="btn btn-danger btn-sm" onclick="this.closest('.wp-edit-row').remove()">حذف ×</button>
         </div>
       `;
       wrap.appendChild(div);
+    }
+
+    function copyPharmaDirectLink() {
+      const code = (privateState.pharmaGateCode || document.getElementById('setPharmaGateCode').value).trim();
+      if (!code) { showToast('احفظ كود الدعوة أولاً.'); return; }
+      const base = window.location.href.substring(0, window.location.href.lastIndexOf('/') + 1);
+      const link = `${base}pharma.html?code=${encodeURIComponent(code)}`;
+      copyText(link, 'تم نسخ رابط الدخول المباشر للصيدلي!');
+    }
+
+    function copyPharmaCodeOnly() {
+      const code = (privateState.pharmaGateCode || document.getElementById('setPharmaGateCode').value).trim();
+      if (!code) { showToast('احفظ كود الدعوة أولاً.'); return; }
+      copyText(code, 'تم نسخ كود الدعوة!');
     }
 
     async function saveAllSettings() {
@@ -1437,6 +1170,12 @@
       const nextUnitCost = Math.max(0, parseFloat(document.getElementById('setUnitCost').value) || 0);
       const nextCommRate = Math.max(0, Math.min(100, parseFloat(document.getElementById('setCommRate').value) || 0));
       const nextCommBase = document.getElementById('setCommBase').value;
+      const nextGateCode = document.getElementById('setPharmaGateCode').value.trim();
+
+      if (nextGateCode && (nextGateCode.includes('/') || nextGateCode === '.' || nextGateCode === '..')) {
+        showToast('كود بوابة الصيدليات لا يمكن أن يحتوي على الرمز /');
+        return;
+      }
 
       const nextPartners = [];
       document.querySelectorAll('.partner-edit-row').forEach(row => {
@@ -1455,13 +1194,17 @@
         if (label && paid > 0 && total > 0) nextWholesalePresets.push({ label, paid, free, total });
       });
 
+      if (nextGateCode && !nextWholesalePresets.length) {
+        showToast('أضف باقة جملة واحدة على الأقل فوق خانة الكود لتظهر للصيدليات.');
+        return;
+      }
+
       const nextProducts = deepCopy(publicState.products);
       nextProducts.forEach((p, i) => {
         const v = parseInt(document.getElementById(`setPkgPrice_${i}`).value);
         if (v > 0) p.price = v;
       });
 
-      // Clean public doc (no pharmaCodeHash or private fields)
       const nextPublic = {
         waNumber: nextWa,
         customPhoto: publicState.customPhoto || '',
@@ -1470,24 +1213,25 @@
         updatedAt: Date.now()
       };
 
+      const oldGateCode = privateState.pharmaGateCode || '';
+
       const nextPrivate = {
         adminEmail: nextAdminEmail,
+        pharmaGateCode: nextGateCode,
         partners: nextPartners,
         wholesalePresets: nextWholesalePresets,
-        settings: {
-          initialStock: nextInitStock,
-          unitCost: nextUnitCost,
-          commRate: nextCommRate,
-          commBase: nextCommBase
-        },
+        settings: { initialStock: nextInitStock, unitCost: nextUnitCost, commRate: nextCommRate, commBase: nextCommBase },
         sales: privateState.sales || [],
         expenses: privateState.expenses || [],
         settlements: privateState.settlements || [],
         updatedAt: Date.now()
       };
 
-      const ok = await window.saveAdminFullSettings(nextPublic, nextPrivate);
-      if (ok) showToast('تم حفظ الإعدادات وتحديث المتجر بنجاح!');
+      const ok = await window.saveAdminFullSettings(nextPublic, nextPrivate, oldGateCode, nextGateCode);
+      if (ok) {
+        document.getElementById('gateShareActions').style.display = nextGateCode ? 'flex' : 'none';
+        showToast('تم حفظ الإعدادات وتفعيل بوابة الصيدليات بنجاح!');
+      }
     }
 
     function handlePhotoUpload(e) {
@@ -1510,13 +1254,10 @@
           const dataUrl = canvas.toDataURL('image/jpeg', 0.72);
           if (dataUrl.length > 450000) { showToast('حجم الصورة كبير، اختر صورة أصغر.'); return; }
           const nextPublic = {
-            waNumber: publicState.waNumber || '',
-            customPhoto: dataUrl,
-            products: publicState.products,
-            pharmacies: publicState.pharmacies || [],
-            updatedAt: Date.now()
+            waNumber: publicState.waNumber || '', customPhoto: dataUrl,
+            products: publicState.products, pharmacies: publicState.pharmacies || [], updatedAt: Date.now()
           };
-          const ok = await window.saveAdminFullSettings(nextPublic, null);
+          const ok = await window.saveAdminFullSettings(nextPublic, null, '', '');
           if (ok) showToast('تم تحديث صورة المنتج في المتجر!');
         };
         img.src = ev.target.result;
@@ -1527,13 +1268,10 @@
     async function removeCustomPhoto() {
       if (!isMainAdmin()) return;
       const nextPublic = {
-        waNumber: publicState.waNumber || '',
-        customPhoto: '',
-        products: publicState.products,
-        pharmacies: publicState.pharmacies || [],
-        updatedAt: Date.now()
+        waNumber: publicState.waNumber || '', customPhoto: '',
+        products: publicState.products, pharmacies: publicState.pharmacies || [], updatedAt: Date.now()
       };
-      const ok = await window.saveAdminFullSettings(nextPublic, null);
+      const ok = await window.saveAdminFullSettings(nextPublic, null, '', '');
       if (ok) showToast('تمت إزالة الصورة المرفوعة.');
     }
 
@@ -1551,11 +1289,10 @@
     });
   </script>
 
-  <!-- Firebase Auth & Firestore Sync (Zero hardcoded emails/secrets) -->
   <script type="module">
     import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-app.js";
     import { getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-auth.js";
-    import { getFirestore, doc, setDoc, updateDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-firestore.js";
+    import { getFirestore, doc, setDoc, updateDoc, deleteDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-firestore.js";
 
     const firebaseConfig = {
       apiKey: "AIzaSyAP9qxWJVVuhzDHCRCJT1SxJo5ZOxnd4AM",
@@ -1572,49 +1309,29 @@
     const publicRef = doc(db, "stores", "public");
     const privateRef = doc(db, "stores", "private");
 
-    let unsubPublic = null;
-    let unsubPrivate = null;
+    let unsubPublic = null, unsubPrivate = null;
 
     onAuthStateChanged(auth, (user) => {
       if (unsubPublic) { unsubPublic(); unsubPublic = null; }
       if (unsubPrivate) { unsubPrivate(); unsubPrivate = null; }
-
-      if (!user || !user.email) {
-        window.onAuthChanged(null);
-        return;
-      }
+      if (!user || !user.email) { window.onAuthChanged(null); return; }
 
       window.onAuthChanged(user.email);
       window.setCloudStatus("busy", "🟡 جاري المزامنة...");
 
-      unsubPublic = onSnapshot(publicRef, (snap) => {
-        if (snap.exists()) window.onPublicCloudData(snap.data());
-      });
-
+      unsubPublic = onSnapshot(publicRef, (snap) => { if (snap.exists()) window.onPublicCloudData(snap.data()); });
       unsubPrivate = onSnapshot(
         privateRef,
         (snap) => {
-          if (snap.exists()) {
-            window.onPrivateCloudData(snap.data());
-            window.setCloudStatus("ok", "🟢 محمي ومتزامن سحابياً");
-          } else {
-            window.setCloudStatus("busy", "🟡 احفظ الإعدادات لتهيئة القاعدة");
-          }
+          if (snap.exists()) { window.onPrivateCloudData(snap.data()); window.setCloudStatus("ok", "🟢 محمي ومتزامن سحابياً"); }
+          else { window.setCloudStatus("busy", "🟡 احفظ الإعدادات لتهيئة القاعدة"); }
         },
-        () => {
-          window.setCloudStatus("off", "🔴 غير مصرح لهذا الحساب");
-          signOut(auth);
-        }
+        () => { window.setCloudStatus("off", "🔴 غير مصرح لهذا الحساب"); signOut(auth); }
       );
     });
 
-    window.firebaseSignIn = async function(email, password) {
-      await signInWithEmailAndPassword(auth, email, password);
-    };
-
-    window.firebaseSignOut = async function() {
-      await signOut(auth);
-    };
+    window.firebaseSignIn = async (email, password) => signInWithEmailAndPassword(auth, email, password);
+    window.firebaseSignOut = async () => signOut(auth);
 
     window.savePharmaciesCloud = async function(pharmaciesList) {
       if (!auth.currentUser) return false;
@@ -1623,11 +1340,7 @@
         await updateDoc(publicRef, { pharmacies: pharmaciesList, updatedAt: Date.now() });
         window.setCloudStatus("ok", "🟢 محمي ومتزامن سحابياً");
         return true;
-      } catch (e) {
-        window.setCloudStatus("off", "🔴 تعذّر الحفظ");
-        showToast("تعذّر الحفظ: تحقق من صلاحيات Firestore Rules.");
-        return false;
-      }
+      } catch (e) { window.setCloudStatus("off", "🔴 تعذّر الحفظ"); return false; }
     };
 
     window.saveOperationalPrivate = async function(partialFields) {
@@ -1637,24 +1350,35 @@
         await updateDoc(privateRef, { ...partialFields, updatedAt: Date.now() });
         window.setCloudStatus("ok", "🟢 محمي ومتزامن سحابياً");
         return true;
-      } catch (e) {
-        window.setCloudStatus("off", "🔴 تعذّر الحفظ");
-        showToast("تعذّر الحفظ: تحقق من الاتصال وصلاحيات القاعدة.");
-        return false;
-      }
+      } catch (e) { window.setCloudStatus("off", "🔴 تعذّر الحفظ"); return false; }
     };
 
-    window.saveAdminFullSettings = async function(nextPublic, nextPrivate) {
+    window.saveAdminFullSettings = async function(nextPublic, nextPrivate, oldGateCode, newGateCode) {
       if (!auth.currentUser) return false;
       window.setCloudStatus("busy", "🟡 جاري حفظ الإعدادات...");
       try {
         if (nextPublic) await setDoc(publicRef, nextPublic);
         if (nextPrivate) await setDoc(privateRef, nextPrivate);
+
+        // Sync secure wholesale gate doc (no code/prices in HTML)
+        if (nextPrivate) {
+          if (oldGateCode && oldGateCode !== newGateCode) {
+            try { await deleteDoc(doc(db, "wholesale_gates", oldGateCode)); } catch (_) {}
+          }
+          if (newGateCode) {
+            await setDoc(doc(db, "wholesale_gates", newGateCode), {
+              tiers: nextPrivate.wholesalePresets || [],
+              waNumber: (nextPublic && nextPublic.waNumber) || '',
+              updatedAt: Date.now()
+            });
+          }
+        }
+
         window.setCloudStatus("ok", "🟢 محمي ومتزامن سحابياً");
         return true;
       } catch (e) {
-        window.setCloudStatus("off", "🔴 غير مسموح (صلاحية المدير فقط)");
-        showToast("غير مسموح: حفظ الإعدادات محصور بالمدير الرئيسي.");
+        window.setCloudStatus("off", "🔴 تعذّر الحفظ (تحقق من Rules)");
+        showToast("تأكد من نشر قواعد Firestore Rules الجديدة أولاً.");
         return false;
       }
     };
