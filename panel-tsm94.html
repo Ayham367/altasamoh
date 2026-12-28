@@ -382,7 +382,7 @@
         <div id="partnersEditorList"></div>
 
         <hr style="border:none; border-top:1px solid var(--border); margin:16px 0;" />
-        <h4 style="color:var(--emerald); margin-bottom:10px;">🏷️ أسعار باقات الأفراد في المتجر (ل.س قديمة)</h4>
+        <h4 style="color:var(--emerald); margin-bottom:10px;">🏷️ أسعار باقات الأفراد في المتجر (3 باقات — ل.س قديمة)</h4>
         <div class="form-grid" id="retailPriceEditors"></div>
 
         <hr style="border:none; border-top:1px solid var(--border); margin:16px 0;" />
@@ -456,11 +456,12 @@
   <div class="toast" id="toastBox"></div>
 
   <script>
+    const ALLOWED_PKG_IDS = ['pkg_1', 'pkg_3', 'pkg_10'];
+
     const DEFAULT_PUBLIC_PRODUCTS = [
-      { id: 'pkg_1', name: 'قطعة واحدة (مفرق)', units: 1, price: 12500, desc: 'عود أراك سعودي طري بتغليف مفرّغ من الهواء داخل حافظة قلمية بمشبك للجيب.', ribbon: '', featured: false },
-      { id: 'pkg_3', name: 'باقة 3 قطع (الأكثر طلباً)', units: 3, price: 35000, desc: 'ثلاث سواكات سعودية بالحافظة القلمية — خيار مثالي للتجربة والتوفير مع توصيل مجاني.', ribbon: '⭐ الأكثر طلباً', featured: true },
-      { id: 'pkg_10', name: 'باقة 10 قطع (أفراد / مكاتب)', units: 10, price: 115000, desc: 'عبوة كاملة من 10 سواكات بالحافظة القلمية — مثالية للاستخدام اليومي أو الإهداء.', ribbon: 'توفير 8%', featured: false },
-      { id: 'pkg_50', name: 'باقة 50 قطعة (عائلات / مناسبات)', units: 50, price: 550000, desc: 'خمس عبوات كاملة للعائلات الكبيرة، المكاتب، والهدايا في المناسبات المباركة.', ribbon: 'توفير 12%', featured: false }
+      { id: 'pkg_1', name: 'قطعة واحدة (مفرق)', units: 1, price: 12500, desc: 'مناسبة للتجربة الأولى مع الحافظة القلمية.', ribbon: '', featured: false },
+      { id: 'pkg_3', name: 'باقة 3 قطع', units: 3, price: 35000, desc: 'خيارك الأفضل للتوفير مع توصيل مجاني داخل حلب.', ribbon: '⭐ الأكثر طلباً', featured: true },
+      { id: 'pkg_10', name: 'باقة 10 قطع (عبوة كاملة)', units: 10, price: 115000, desc: 'مثالية للعائلة، الاستخدام اليومي، أو الإهداء.', ribbon: 'توفير 8%', featured: false }
     ];
 
     let publicState = { waNumber: '', customPhoto: '', products: deepCopy(DEFAULT_PUBLIC_PRODUCTS), pharmacies: [] };
@@ -485,14 +486,16 @@
       return String(s || '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
     }
 
-    function ensurePkg3(list) {
-      let arr = Array.isArray(list) && list.length ? deepCopy(list) : deepCopy(DEFAULT_PUBLIC_PRODUCTS);
-      if (!arr.some(p => p.id === 'pkg_3')) {
-        const def3 = deepCopy(DEFAULT_PUBLIC_PRODUCTS.find(p => p.id === 'pkg_3'));
-        arr = arr.map(p => (p.id === 'pkg_10' ? { ...p, featured: false } : p));
-        arr.splice(1, 0, def3);
-      }
-      return arr;
+    function mergeAllowedProducts(cloudList) {
+      const result = deepCopy(DEFAULT_PUBLIC_PRODUCTS);
+      if (!Array.isArray(cloudList)) return result;
+      result.forEach(pkg => {
+        const match = cloudList.find(c => c && c.id === pkg.id);
+        if (match && Number(match.price) > 0) {
+          pkg.price = Number(match.price);
+        }
+      });
+      return result.filter(p => ALLOWED_PKG_IDS.includes(p.id));
     }
 
     function getActivePartners() {
@@ -578,7 +581,7 @@
       publicState = {
         waNumber: data.waNumber || '',
         customPhoto: data.customPhoto || '',
-        products: ensurePkg3(data.products),
+        products: mergeAllowedProducts(data.products),
         pharmacies: Array.isArray(data.pharmacies) ? data.pharmacies : []
       };
       if (currentUserEmail) {
@@ -1199,9 +1202,10 @@
         return;
       }
 
-      const nextProducts = deepCopy(publicState.products);
+      const nextProducts = mergeAllowedProducts(publicState.products);
       nextProducts.forEach((p, i) => {
-        const v = parseInt(document.getElementById(`setPkgPrice_${i}`).value);
+        const el = document.getElementById(`setPkgPrice_${i}`);
+        const v = el ? parseInt(el.value) : 0;
         if (v > 0) p.price = v;
       });
 
@@ -1230,7 +1234,7 @@
       const ok = await window.saveAdminFullSettings(nextPublic, nextPrivate, oldGateCode, nextGateCode);
       if (ok) {
         document.getElementById('gateShareActions').style.display = nextGateCode ? 'flex' : 'none';
-        showToast('تم حفظ الإعدادات وتفعيل بوابة الصيدليات بنجاح!');
+        showToast('تم حفظ الإعدادات وتحديث الباقات بنجاح!');
       }
     }
 
@@ -1255,7 +1259,7 @@
           if (dataUrl.length > 450000) { showToast('حجم الصورة كبير، اختر صورة أصغر.'); return; }
           const nextPublic = {
             waNumber: publicState.waNumber || '', customPhoto: dataUrl,
-            products: publicState.products, pharmacies: publicState.pharmacies || [], updatedAt: Date.now()
+            products: mergeAllowedProducts(publicState.products), pharmacies: publicState.pharmacies || [], updatedAt: Date.now()
           };
           const ok = await window.saveAdminFullSettings(nextPublic, null, '', '');
           if (ok) showToast('تم تحديث صورة المنتج في المتجر!');
@@ -1269,7 +1273,7 @@
       if (!isMainAdmin()) return;
       const nextPublic = {
         waNumber: publicState.waNumber || '', customPhoto: '',
-        products: publicState.products, pharmacies: publicState.pharmacies || [], updatedAt: Date.now()
+        products: mergeAllowedProducts(publicState.products), pharmacies: publicState.pharmacies || [], updatedAt: Date.now()
       };
       const ok = await window.saveAdminFullSettings(nextPublic, null, '', '');
       if (ok) showToast('تمت إزالة الصورة المرفوعة.');
@@ -1360,7 +1364,6 @@
         if (nextPublic) await setDoc(publicRef, nextPublic);
         if (nextPrivate) await setDoc(privateRef, nextPrivate);
 
-        // Sync secure wholesale gate doc (no code/prices in HTML)
         if (nextPrivate) {
           if (oldGateCode && oldGateCode !== newGateCode) {
             try { await deleteDoc(doc(db, "wholesale_gates", oldGateCode)); } catch (_) {}
