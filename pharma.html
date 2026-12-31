@@ -300,7 +300,7 @@
     }
 
     .tier-price {
-      font-size: 1.4rem;
+      font-size: 1.45rem;
       font-weight: 900;
       color: var(--emerald);
       line-height: 1.2;
@@ -352,13 +352,13 @@
     }
 
     .chip-btn {
-      padding: 6px 12px;
+      padding: 7px 13px;
       border-radius: 999px;
       border: 1.5px solid var(--border);
       background: #fff;
       color: var(--emerald);
       font-weight: 800;
-      font-size: 0.82rem;
+      font-size: 0.84rem;
       cursor: pointer;
     }
     .chip-btn.active {
@@ -528,17 +528,17 @@
     <div class="portal-banner">
       <div>
         <h2>أهلاً بكم في بوابة الجملة لمتجر التسامح</h2>
-        <p>الأسعار بالليرة السورية القديمة • التوصيل مجاني لباب الصيدلية في حلب • الدفع عند الاستلام</p>
+        <p>الأسعار بالعملة الجديدة (ل.س) • التوصيل مجاني لباب الصيدلية في حلب • الدفع عند الاستلام</p>
       </div>
       <button type="button" class="btn btn-outline btn-sm" onclick="lockGate()">🔒 قفل البوابة</button>
     </div>
 
     <h3 class="section-title">📦 باقات الجملة وعروض البونص</h3>
-    <p class="section-sub">عود أراك سعودي طري بتغليف مفرّغ من الهواء داخل حافظة قلمية بمشبك للجيب — تشكيلة الحرمين والريحان والروحان والفضل.</p>
+    <p class="section-sub">تشكيلة مختارة من أجود أصناف الأراك السعودي الطري، بتغليف حراري مفرّغ وحافظة قلمية للجيب.</p>
 
     <div class="tiers-grid" id="tiersGrid"></div>
 
-    <!-- Pharmacy Profit Calculator -->
+    <!-- Pharmacy Profit Calculator (New SYP) -->
     <div class="calc-card">
       <h3 class="section-title">🧮 حاسبة أرباح الصيدلية</h3>
       <p class="section-sub">اختر الباقة وسعر المبيع للزبون في صيدليتك لتعرف صافي ربحك مباشرة:</p>
@@ -550,13 +550,14 @@
             <select id="calcTierSelect" class="form-control" onchange="updateCalculator()"></select>
           </div>
           <div class="form-group">
-            <label>سعر المبيع المقترح للقطعة في الصيدلية (ل.س قديمة)</label>
+            <label>سعر المبيع المقترح للقطعة في الصيدلية (ل.س — العملة الجديدة)</label>
             <div class="price-chips" id="retailChips">
-              <button type="button" class="chip-btn" onclick="setRetailPrice(12500)">12,500 ل.س</button>
-              <button type="button" class="chip-btn" onclick="setRetailPrice(14000)">14,000 ل.س</button>
-              <button type="button" class="chip-btn active" onclick="setRetailPrice(15000)">15,000 ل.س</button>
+              <button type="button" class="chip-btn" data-price="100" onclick="setRetailPrice(100)">100 ل.س</button>
+              <button type="button" class="chip-btn active" data-price="125" onclick="setRetailPrice(125)">125 ل.س</button>
+              <button type="button" class="chip-btn" data-price="140" onclick="setRetailPrice(140)">140 ل.س</button>
+              <button type="button" class="chip-btn" data-price="150" onclick="setRetailPrice(150)">150 ل.س</button>
             </div>
-            <input type="number" id="calcRetailInput" class="form-control" value="15000" min="1000" step="500" oninput="syncChipsAndCalc()" />
+            <input type="number" id="calcRetailInput" class="form-control" value="125" min="10" step="5" oninput="syncChipsAndCalc()" />
           </div>
           <button type="button" class="btn btn-wa" style="width:100%;" onclick="openOrderFromCalc()">
             اطلب هذه الباقة لصيدليتك عبر واتساب
@@ -625,7 +626,12 @@
     let wholesaleTiers = [];
 
     function fmtNum(n) {
-      return Number(n || 0).toLocaleString('en-US');
+      const num = Number(n || 0);
+      const hasFrac = Math.abs(num - Math.round(num)) > 0.04;
+      return num.toLocaleString('en-US', {
+        minimumFractionDigits: 0,
+        maximumFractionDigits: hasFrac ? 1 : 0
+      });
     }
 
     function escapeHtml(s) {
@@ -648,6 +654,18 @@
     function toggleCodeVisibility() {
       const inp = document.getElementById('gateCodeInput');
       inp.type = inp.type === 'password' ? 'text' : 'password';
+    }
+
+    // Auto-convert any legacy old-SYP wholesale tier into New SYP cleanly
+    function normalizeTierToNewSyp(t) {
+      const paid = Number(t.paid) || 1;
+      const free = Number(t.free) || 0;
+      const totalUnits = Math.max(1, paid + free);
+      let total = Number(t.total) || 0;
+      if ((total / totalUnits) >= 1000) {
+        total = Number((total / 100).toFixed(2));
+      }
+      return { ...t, paid, free, total };
     }
 
     window.onPublicWaLoaded = function(wa) {
@@ -688,12 +706,11 @@
         }
 
         if (data.waNumber) currentWaNumber = data.waNumber;
-        wholesaleTiers = data.tiers;
+        wholesaleTiers = data.tiers.map(normalizeTierToNewSyp);
         document.getElementById('gateView').style.display = 'none';
         document.getElementById('portalView').style.display = 'block';
         renderPortal();
 
-        // Clean URL query param after unlock
         if (window.location.search) {
           window.history.replaceState({}, document.title, window.location.pathname);
         }
@@ -714,7 +731,7 @@
     }
 
     function renderPortal() {
-      const retailRef = parseFloat(document.getElementById('calcRetailInput').value) || 15000;
+      const retailRef = parseFloat(document.getElementById('calcRetailInput').value) || 125;
       const grid = document.getElementById('tiersGrid');
 
       grid.innerHTML = wholesaleTiers.map((t, idx) => {
@@ -722,7 +739,7 @@
         const free = Number(t.free) || 0;
         const total = Number(t.total) || 0;
         const totalUnits = paid + free;
-        const effUnit = Math.round(total / totalUnits);
+        const effUnit = total / totalUnits;
         const estProfit = (retailRef * totalUnits) - total;
         const isBest = idx === 1 || (wholesaleTiers.length === 1 && idx === 0);
 
@@ -766,7 +783,7 @@
     function syncChipsAndCalc() {
       const val = parseFloat(document.getElementById('calcRetailInput').value) || 0;
       document.querySelectorAll('#retailChips .chip-btn').forEach(b => {
-        const num = parseInt(b.textContent.replace(/[^0-9]/g, ''));
+        const num = parseFloat(b.dataset.price);
         b.classList.toggle('active', num === val);
       });
       renderPortal();
@@ -796,10 +813,10 @@
       document.getElementById('calcResultsBox').innerHTML = `
         <div class="res-row"><span>إجمالي القطع المستلمة:</span><strong>${fmtNum(totalUnits)} قطعة (${paid}${free > 0 ? ' + ' + free + ' مجاناً' : ''})</strong></div>
         <div class="res-row"><span>تكلفة الشراء الكلية:</span><strong>${fmtNum(totalCost)} ل.س</strong></div>
-        <div class="res-row"><span>التكلفة الفعلية للقطعة:</span><strong>${fmtNum(Math.round(effCost))} ل.س</strong></div>
-        <div class="res-row"><span>إجمالي المبيعات بالصيدلية:</span><strong>${fmtNum(Math.round(totalRevenue))} ل.س</strong></div>
-        <div class="res-row"><span>صافي الربح في القطعة الواحدة:</span><strong>${fmtNum(Math.round(profitPerUnit))} ل.س</strong></div>
-        <div class="res-row res-big"><span>✨ صافي ربح الصيدلية الكلي:</span><strong>${fmtNum(Math.round(netProfit))} ل.س (${roi}%)</strong></div>
+        <div class="res-row"><span>التكلفة الفعلية للقطعة:</span><strong>${fmtNum(effCost)} ل.س</strong></div>
+        <div class="res-row"><span>إجمالي المبيعات بالصيدلية:</span><strong>${fmtNum(totalRevenue)} ل.س</strong></div>
+        <div class="res-row"><span>صافي الربح في القطعة الواحدة:</span><strong>${fmtNum(profitPerUnit)} ل.س</strong></div>
+        <div class="res-row res-big"><span>✨ صافي ربح الصيدلية الكلي:</span><strong>${fmtNum(netProfit)} ل.س (${roi}%)</strong></div>
       `;
     }
 
@@ -833,7 +850,7 @@
       let msg = `السلام عليكم ورحمة الله، طلب توريد جملة من بوابة الصيدليات (متجر التسامح):\n\n`;
       msg += `📦 الباقة: *${t.label}* × ${qty}\n`;
       msg += `🔢 إجمالي القطع: *${fmtNum(totalUnits)} قطعة*\n`;
-      msg += `💵 الإجمالي: *${fmtNum(totalPrice)} ل.س قديمة*\n`;
+      msg += `💵 الإجمالي: *${fmtNum(totalPrice)} ل.س (العملة الجديدة)*\n`;
       msg += `🏥 اسم الصيدلية / المحل: ${pharma}\n`;
       msg += `📍 العنوان في حلب: ${addr}`;
       if (notes) msg += `\n📝 ملاحظات: ${notes}`;
@@ -870,20 +887,17 @@
     const app = initializeApp(firebaseConfig);
     const db = getFirestore(app);
 
-    // Fetch public WhatsApp number
     getDoc(doc(db, "stores", "public")).then(snap => {
       if (snap.exists() && snap.data().waNumber) {
         window.onPublicWaLoaded(snap.data().waNumber);
       }
     }).catch(() => {});
 
-    // Server-verified invite code lookup
     window.fetchWholesaleGate = async function(code) {
       const snap = await getDoc(doc(db, "wholesale_gates", code));
       return snap.exists() ? snap.data() : null;
     };
 
-    // Auto-unlock if shared via direct link (?code=...)
     const params = new URLSearchParams(window.location.search);
     const urlCode = params.get('code');
     if (urlCode) {
